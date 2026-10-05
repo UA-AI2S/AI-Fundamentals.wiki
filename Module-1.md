@@ -12,7 +12,7 @@ Module 1 gives every learner a working mental model of modern AI in about 4 hour
 | --- | --- |
 | Effort budget | About 4 hours of the 20-hour course |
 | Platform | D2L Brightspace, asynchronous, self-paced |
-| Media mix | Short videos, readings, interactive web demos, guided practice with the learner's own AI tool |
+| Media mix | One 3-minute module introduction video; curated readings and YouTube videos per chapter; interactive web demos; hands-on practice with the learner's own AI tool |
 | Graded work | Knowledge check (80% to pass, retakes allowed); Predict the Failure submission; two Field Journal entries |
 | Prerequisite | None; this module unlocks Modules 2–5 |
 
@@ -26,86 +26,110 @@ By the end of Module 1, learners will be able to:
 4. **Distinguish** chat, multimodal, reasoning and tool-using AI systems by what they can do. *(Analyze)*
 5. **Predict, test and interpret** where a model succeeds or fails on everyday tasks. *(Evaluate)*
 
-## Lesson sequence
+## Module structure
 
-Five lessons of about 30 minutes each lead into the signature activity, the journal and the knowledge check, for about 240 minutes in total.
+Module 1 opens with one 3-minute introduction video, then five self-paced chapters built on curated, freely available readings and YouTube videos, for about 240 minutes in total.
 
-| # | Lesson | Objective | Media mix | Minutes |
+| # | Component | Objective | What learners do | Minutes |
 | --- | --- | --- | --- | --- |
-| 1.1 | From Rules to Learning | 1 | Video (8 min) · short reading · timeline graphic | 30 |
-| 1.2 | How a Language Model Writes | 2 | Video (10 min) · interactive tokenizer demo · try-it in own tool | 35 |
-| 1.3 | Fluent Is Not the Same as True | 3 | Video (8 min) · reading · guided hallucination test | 30 |
-| 1.4 | Beyond Chat: Seeing, Reasoning, Acting | 4 | Video (8 min) · comparison table · try-it in own tool | 30 |
-| 1.5 | The Jagged Frontier | 5 | Video (8 min) · case reading · self-check | 25 |
-| A | Activity: Predict the Failure | 5 | Downloadable template · own AI tool · submission | 60 |
-| J | Field Journal, two entries | 3, 5 | Guided prompts | 15 |
+| 0 | Module introduction video (instructor-recorded with slides, \~3 min) | All | Watch; write Field Journal Entry 1 | 15 |
+| 1.1 | Chapter: From Rules to Learning | 1 | Read a short course page; one curated video; one reading; browser demo | 30 |
+| 1.2 | Chapter: How a Language Model Writes | 2 | Course page; one curated video; one reading; interactive demo | 35 |
+| 1.3 | Chapter: Fluent Is Not the Same as True | 3 | Course page; one curated video; one reading; guided hallucination test | 30 |
+| 1.4 | Chapter: Beyond Chat | 4 | Course page; one curated video; one reading; try-it in own tool | 30 |
+| 1.5 | Chapter: The Jagged Frontier | 5 | Course page; one reading; self-check | 25 |
+| A | Activity: Predict the Failure | 5 | Template; own AI tool; submission | 60 |
+| J | Field Journal Entry 2 | 3, 5 | Guided prompts | 5 |
 | Q | Knowledge check | 1–5 | Auto-graded quiz, 12 items | 15 |
 
-Each lesson follows the same rhythm: a hook question, a short video, one interactive or hands-on step, and a two-question self-check.
+**Introduction video (script outline, \~3 minutes)**
 
-## Lesson content outlines
+1. *Hook (0:00–0:30):* the same question asked of an AI tool twice, producing two confident, different answers.
+2. *The guiding question (0:30–1:15):* What kind of thing is this? Why a mental model matters more than tool tips.
+3. *The route (1:15–2:30):* five chapters, from how AI learns to where it fails.
+4. *The challenge (2:30–3:00):* the Predict the Failure activity, and an invitation to start the Field Journal.
 
-Each outline lists the hook, the key points the video and reading must carry, and the hands-on step; scripts follow in Stage 3.
+**Chapter rhythm:** each chapter has a short course-written page (hook, key points, glossary links), one **core** video or reading that every learner completes, **optional** deeper sources, one hands-on step, and a two-question self-check. Core items keep the chapter within its time budget; optional items serve learners who want more depth.
 
-### 1.1 From Rules to Learning
+**Source selection criteria:** freely accessible without a paid subscription; authored by researchers, universities or established educators; highly cited or widely adopted in teaching; stable URL; captions available for videos. Every source carries its year so learners can judge currency.
+
+## Chapter 1.1 — From Rules to Learning
 
 **Hook:** How would you write rules to recognize a cat in any photo?
 
-- Symbolic AI wrote knowledge as explicit rules; it worked in narrow domains and broke in messy ones.
-- Machine learning reverses the approach: show examples, let the system find the pattern.
-- Deep learning stacks many layers of simple units, enabling learning from images, sound and text.
-- Foundation models are trained once at very large scale, then adapted to many tasks.
-- Key idea: modern AI is learned from data, so its strengths and blind spots come from that data.
+**Key points:** symbolic AI wrote knowledge as explicit rules and broke in messy domains · machine learning finds patterns in examples · deep learning stacks many layers of simple units · foundation models are trained once at scale and adapted to many tasks · because modern AI is learned from data, its strengths and blind spots come from that data.
 
-**Hands-on:** a browser-based "train a classifier" demo (e.g., Google's Teachable Machine) using a webcam or uploaded images.
+| Role | Source | Type · year | Why it is here |
+| --- | --- | --- | --- |
+| Core | [But what is a neural network? Deep learning, chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown (Grant Sanderson) | YouTube video, \~19 min · 2017 | The most widely used visual introduction to neural networks; tens of millions of views |
+| Optional | [Elements of AI, Chapter 1: What is AI?](https://course.elementsofai.com/) — University of Helsinki and MinnaLearn | Free online course text · ongoing | Non-technical definitions and philosophy of AI; adopted by universities and governments across Europe |
+| Optional | LeCun, Bengio & Hinton, "Deep learning," *Nature* 521, 436–444 ([doi:10.1038/nature14539](https://doi.org/10.1038/nature14539)) | Peer-reviewed review · 2015 | Foundational, highly cited overview by three Turing Award recipients |
+| Optional | Bommasani et al., [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258) — Stanford CRFM | Report (preprint) · 2021 | Coined and defined "foundation model"; read the introduction only |
 
-### 1.2 How a Language Model Writes
+**Hands-on:** train an image classifier in the browser with [Teachable Machine](https://teachablemachine.withgoogle.com/), then test it on an example it was not trained on.
+
+## Chapter 1.2 — How a Language Model Writes
 
 **Hook:** Finish this sentence: "The capital of France is…" How did you know?
 
-- Text is split into tokens; the model assigns a probability to every possible next token.
-- Pretraining: predicting the next token across very large text collections.
-- Post-training: instruction tuning and human or AI feedback shape it into a helpful assistant.
-- Generation repeats prediction one token at a time; settings such as temperature affect variety.
-- Training happens once and is costly; inference happens every time someone uses the model.
+**Key points:** text is split into tokens, and the model assigns a probability to every possible next token · pretraining is next-token prediction over very large text collections · post-training (instruction tuning, human feedback) turns a base model into an assistant · generation repeats prediction one token at a time, so answers vary · training happens once; inference happens at every use.
 
-**Hands-on:** a public tokenizer demo, then asking the same question three times in one's own tool and comparing answers.
+| Role | Source | Type · year | Why it is here |
+| --- | --- | --- | --- |
+| Core | [Large Language Models explained briefly](https://www.youtube.com/watch?v=LPZh9BOjkQs) — 3Blue1Brown | YouTube video, \~8 min · 2024 | Made for a general-audience exhibit at the Computer History Museum |
+| Core | Lee & Trott, [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with) — Understanding AI | Long-form explainer · 2023 | Co-written by a journalist and a UC San Diego cognitive scientist; widely assigned in courses. Core: the word-vector and training sections only |
+| Optional | [Intro to Large Language Models (1-hour talk)](https://www.youtube.com/watch?v=zjkBMFhNj_g) — Andrej Karpathy | YouTube talk, \~60 min · 2023 | Founding OpenAI member; covers training, fine-tuning, tool use and security; predates reasoning models |
+| Optional | [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) — Andrej Karpathy | YouTube video, \~3.5 h · 2025 | Full training stack for a general audience; assign by chapter markers |
+| Optional | Ouyang et al., [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | Peer-reviewed (NeurIPS) · 2022 | The InstructGPT paper behind modern chat assistants; read the abstract and Figure 2 |
 
-### 1.3 Fluent Is Not the Same as True
+**Hands-on:** type a sentence into [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) (Georgia Tech) and watch next-token probabilities change with temperature; then ask your own AI tool the same question three times and compare.
+
+## Chapter 1.3 — Fluent Is Not the Same as True
 
 **Hook:** Ask your AI tool for three sources on a niche topic in your field. Are they real?
 
-- The model optimizes for plausible text, not verified truth.
-- Hallucinations are more likely for rare facts, precise citations, numbers and recent events.
-- Training and evaluation that reward guessing over admitting uncertainty encourage confident errors.
-- Mitigations include retrieval and web search, citations to check, and asking the model to state uncertainty; none removes the risk.
-- Verification is a human responsibility.
+**Key points:** the model produces plausible text, not verified truth · hallucinations are most likely for rare facts, precise citations, numbers and recent events · training and evaluation that reward guessing over admitting uncertainty encourage confident errors · retrieval, web search and stated uncertainty reduce but do not remove the risk · verification remains a human responsibility.
 
-**Hands-on:** guided hallucination test with a verification checklist.
+| Role | Source | Type · year | Why it is here |
+| --- | --- | --- | --- |
+| Core | [Why Large Language Models Hallucinate](https://www.youtube.com/watch?v=cfqtFvWOfg0) — IBM Technology | YouTube video, \~10 min · 2023 | Clear taxonomy of hallucination types and practical mitigations; widely listed in library AI guides |
+| Core | Kalai, Nachum, Vempala & Zhang, [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664) — OpenAI and Georgia Tech | Preprint · 2025 | Argues hallucination follows from training and evaluation that reward guessing; core reading is the abstract and introduction |
+| Optional | Ji et al., "Survey of Hallucination in Natural Language Generation," *ACM Computing Surveys* 55(12) ([doi:10.1145/3571730](https://doi.org/10.1145/3571730)) | Peer-reviewed survey · 2023 | The most cited survey on the topic; for learners who want the research landscape |
+| Optional | Bender, Gebru, McMillan-Major & Shmitchell, "On the Dangers of Stochastic Parrots," FAccT ([doi:10.1145/3442188.3445922](https://doi.org/10.1145/3442188.3445922)) | Peer-reviewed · 2021 | Influential critique of fluency without grounding; frames the debate learners will meet in the media |
 
-### 1.4 Beyond Chat: Seeing, Reasoning, Acting
+**Hands-on:** repeat the hook with your own tool, then check each source against Google Scholar or a library database using a five-step verification checklist (exists? authors? year? venue? claim supported?).
+
+## Chapter 1.4 — Beyond Chat: Seeing, Reasoning, Acting
 
 **Hook:** What can your AI tool do today that it could not do two years ago?
 
-- Multimodal systems take in and produce images, audio and documents.
-- Reasoning models spend extra computation working through a problem before answering.
-- Tool use lets models search the web, run code and operate software; agents chain these steps toward a goal.
-- Longer context lets a model work with whole documents or codebases.
-- New capability brings new risks: more autonomy means more to supervise (developed in Module 3).
+**Key points:** multimodal systems take in and produce images, audio and documents · reasoning models spend extra computation working through a problem before answering · tool use lets models search, run code and operate software, and agents chain these steps toward a goal · longer context lets models work with whole documents · more autonomy means more to supervise (developed in Module 3).
 
-**Hands-on:** one task done three ways in the learner's own tool (plain chat, with an uploaded file, with web search if available).
+| Role | Source | Type · year | Why it is here |
+| --- | --- | --- | --- |
+| Core | [What are AI Agents?](https://www.youtube.com/watch?v=F8NKVhkZZWI) — IBM Technology (Maya Murad) | YouTube video, \~12 min · 2024 | Explains the shift from single models to systems that use tools, memory and planning |
+| Core | [Inside the AI Index: 12 Takeaways from the 2026 Report](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — Stanford HAI | Institutional report summary · 2026 | Independent, data-based snapshot of current capabilities and their limits; replace with each new edition |
+| Optional | [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report), Technical Performance chapter — Stanford HAI | Institutional report · 2026 | Benchmark trends for reasoning, multimodal and agentic systems |
+| Optional | Wei et al., [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) | Peer-reviewed (NeurIPS) · 2022 | Highly cited origin of step-by-step reasoning in language models |
+| Optional | Yao et al., [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | Peer-reviewed (ICLR) · 2023 | Highly cited foundation of tool-using agents |
 
-### 1.5 The Jagged Frontier
+**Hands-on:** do one task three ways in your own tool (plain chat, with an uploaded file, with web search if available) and note what changed in the answer and its sources.
+
+## Chapter 1.5 — The Jagged Frontier
 
 **Hook:** Can a model that passes professional exams fail to count letters in a word?
 
-- AI capability is uneven: excellent at some hard tasks, unreliable at some easy ones.
-- The boundary is hard to predict from human intuition about difficulty.
-- In the Harvard–BCG field experiment, consultants gained on tasks inside the frontier and did worse on one just outside it.
-- The frontier moves with each model release, so personal testing beats general rules.
-- Bridge to the activity: learners now predict where their own tool's frontier lies.
+**Key points:** AI capability is uneven, excellent at some hard tasks and unreliable at some easy ones · the boundary does not follow human intuition about difficulty · in a preregistered experiment with 758 Boston Consulting Group consultants, AI raised productivity and quality on tasks inside the frontier, but on a task outside it AI users were 19 percentage points less likely to reach the correct answer · the frontier moves with each model release, so personal testing beats general rules.
 
-**Hands-on:** a five-item self-check on which side of the frontier each task falls, with explanations.
+| Role | Source | Type · year | Why it is here |
+| --- | --- | --- | --- |
+| Core | Mollick, [Centaurs and Cyborgs on the Jagged Frontier](https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged) — One Useful Thing | Essay by a study co-author · 2023 | Accessible account of the experiment and the two ways people worked with AI; widely cited |
+| Optional | Dell'Acqua et al., [Navigating the Jagged Technological Frontier](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf), *Organization Science* | Peer-reviewed · 2026 (working paper 2023) | The published study; read the abstract and the figures |
+| Optional | [The 2026 AI Index Report, Economy chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) — Stanford HAI | Institutional report · 2026 | Summarizes productivity gains across studies, and why gains shrink on deeper reasoning tasks |
+
+**Hands-on:** a five-item self-check placing everyday tasks inside or outside the frontier, with explanations; this leads directly into the Predict the Failure activity.
+
+No curated video is assigned in this chapter; the core essay carries the concept, and the activity makes it concrete.
 
 ## Signature activity: Predict the Failure
 
@@ -138,7 +162,7 @@ Learners forecast how their own AI tool will perform on ten tasks, test each one
 
 1. Where was your prediction most wrong, and what had you assumed about how the model works?
 2. Which failures would you not have noticed without verification?
-3. Using Lessons 1.2–1.5, explain one success and one failure in mechanistic terms.
+3. Using Chapters 1.2–1.5, explain one success and one failure in mechanistic terms.
 
 **Completion criteria:** all ten rows completed, each with a verification method; reflections of at least 75 words each; a statement of which AI tool and version were used and how AI assisted the submission, if at all.
 
@@ -146,7 +170,7 @@ Learners forecast how their own AI tool will perform on ten tasks, test each one
 
 Module 1 opens the Field Journal with two entries that set a baseline the learner revisits in the capstone.
 
-**Entry 1 — Baseline (before Lesson 1.1)**
+**Entry 1 — Baseline (after the introduction video)**
 
 - Which AI tools do you use now, for what, and how often?
 - On a scale of 1–5, how much do you trust their output? Why?
@@ -211,8 +235,8 @@ Each Module 1 element maps to a standard D2L Brightspace tool, with release cond
 
 | Element | D2L tool | Setup notes |
 | --- | --- | --- |
-| Module page and lessons 1.1–1.5 | Content (one unit, five sub-modules) | Video embedded with captions; readings as HTML pages with glossary links |
-| Lesson self-checks | Quizzes (ungraded practice) or Content self-assessments | Immediate feedback; not counted toward completion |
+| Introduction video and Chapters 1.1–1.5 | Content (one unit, five sub-modules) | Instructor-recorded intro video with slide deck and captions; one HTML page per chapter with external links to curated readings, YouTube videos and demos (opening in a new tab), plus glossary links |
+| Chapter self-checks | Quizzes (ungraded practice) or Content self-assessments | Immediate feedback; not counted toward completion |
 | Glossary | Content page or Glossary widget | Shared across all five modules |
 | Predict the Failure | Assignments (file submission) | Template provided as a .docx and an online form; completion rubric attached |
 | Field Journal | Assignments (private folder) | One folder for the whole course, two submissions in Module 1 |
@@ -225,13 +249,13 @@ Each Module 1 element maps to a standard D2L Brightspace tool, with release cond
 
 ## Six-month review checklist
 
-Module 1 is reviewed every six months; Lesson 1.4 and the activity task set are the most time-sensitive parts.
+Module 1 is reviewed every six months; Chapter 1.4, the curated source lists and the activity task set are the most time-sensitive parts.
 
-- [ ] Lesson 1.4: update examples of multimodal, reasoning and agentic capabilities
-- [ ] Lesson 1.5: check whether any example of an "easy" failure is now reliably solved
+- [ ] Chapter 1.4: update examples of multimodal, reasoning and agentic capabilities
+- [ ] Chapter 1.5: check whether any example of an "easy" failure is now reliably solved
 - [ ] Predict the Failure: replace tasks that nearly all learners report as solved, using journal and activity data
-- [ ] Lesson 1.3: refresh hallucination research and mitigation examples
-- [ ] Verify every external demo link and tool still works on free tiers
+- [ ] Chapter 1.3: refresh hallucination research and mitigation examples
+- [ ] Verify every curated reading, YouTube video and demo still works and is free to access; replace superseded editions, such as the annual AI Index
 - [ ] Review quiz item statistics; revise items with very high or very low success rates
 - [ ] Update the glossary for new terms
 - [ ] Log changes in a version note visible to learners
