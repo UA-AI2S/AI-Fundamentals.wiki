@@ -1,5 +1,7 @@
 # AI Fundamentals for Professionals — Course Blueprint (Stage 1)
 
+# AI Fundamentals for Professionals — Course Blueprint (Stage 1)
+
 Oct 4, 2026 · @Carlos Lizarraga
 
 ## Course overview
@@ -23,6 +25,18 @@ This course teaches judgment about AI, not proficiency with any single tool: lea
 4. **The learner's own context as material.** Activities draw on the learner's real tasks, field and daily life.
 5. **Breadth of application.** Use cases span health, social sciences, humanities, business and the natural sciences, chosen for shared relevance across regions.
 
+**Critical thinking as the core skill.** The course treats critical thinking as the fundamental skill for assessing AI outputs, AI-related claims and one's own AI use. It is taught explicitly through one short, reusable routine, the **SEATS check**, introduced in Module 1 and practiced in every module:
+
+| Step | Question to ask | Example |
+| --- | --- | --- |
+| **S**ource | Where does this come from, who produced it, and what might they want? | An AI answer, a vendor's benchmark claim, a viral image |
+| **E**vidence | What supports it, and how strong is that evidence (which tier)? | Peer-reviewed study vs. press release vs. no evidence |
+| **A**lternatives | What else could explain this? What is the strongest counterargument? | Data leakage, chance, a flattering (sycophantic) answer |
+| **T**est | Can I check it myself? | Another source, a calculation, my own expertise, my Personal Eval Set |
+| **S**takes | What happens if it is wrong, and how much checking does that justify? | A casual question vs. a medical, legal or hiring decision |
+
+Learners are told from the first module that every activity, quiz and the capstone will ask them to apply SEATS, so the skill becomes a habit rather than a topic.
+
 ## Course learning outcomes and certificate
 
 By the end of the course, learners will be able to:
@@ -32,6 +46,8 @@ By the end of the course, learners will be able to:
 3. **Apply** structured collaboration and delegation practices, including oversight of AI agents, to tasks from their own field. *(Apply)*
 4. **Analyze** the social, economic, informational and environmental effects of AI using quantitative and qualitative evidence. *(Analyze)*
 5. **Design** a personal, evidence-based charter for AI use that protects their expertise, privacy and wellbeing. *(Create)*
+
+6) **Apply** a consistent critical-thinking routine (the SEATS check) to AI outputs, AI-related claims and their own AI use, and show measurable growth in that habit over the course. *(Apply, Evaluate)*
 
 **Certificate requirements (proposed)**
 
@@ -129,6 +145,8 @@ Three threads connect the modules so that the certificate reflects sustained pra
 | Personal Eval Set | Build 10–15 test items from their own tasks; re-run them as tools and skills change | Built in Module 3; revisited in Modules 4 and 5 | Rubric on test design and interpretation |
 | Personal AI Use Charter (capstone) | State where they will delegate, collaborate, verify or abstain, citing course evidence | Drafted across Modules 3–5; submitted at the end | Published rubric; peer review |
 
+**Critical-thinking thread.** Alongside the three threads above, the SEATS check runs through the whole course: learners rate their own SEATS habits in Field Journal Entry 1, apply SEATS in each module's activity, and re-rate themselves in Entry 10. The capstone rubric adds a dedicated "Quality of reasoning" criterion, and every module's knowledge check includes items that test SEATS on short scenarios.
+
 **Assessment model for an asynchronous, open audience**
 
 - **Knowledge checks:** auto-graded, multiple-choice and scenario-based; retakes allowed.
@@ -171,6 +189,8 @@ Twenty core terms anchor the first draft; the full glossary grows module by modu
 | Sycophancy | An AI system's tendency to agree with or flatter the user rather than be accurate | 5 |
 | Anthropomorphism | Attributing human traits, feelings or intentions to non-human systems | 5 |
 
+**Added terms:** *Critical thinking* — careful, evidence-based evaluation of claims and outputs before accepting or acting on them (all modules). *SEATS check* — the course's five-step critical-thinking routine: Source, Evidence, Alternatives, Test, Stakes (all modules).
+
 ## Key readings by module
 
 Each module starts with two to four anchor sources. These are cited from prior knowledge; links, details and currency will be verified in Stage 2.
@@ -194,6 +214,17 @@ Each module starts with two to four anchor sources. These are cited from prior k
 | 4 | Regulation (EU) 2024/1689, the EU AI Act (incl. Article 4, AI literacy) | LAW | Governance landscape |
 | 5 | Sharma et al. (2024), *Towards Understanding Sycophancy in Language Models*, ICLR | PR | Mechanisms of sycophancy |
 | 5 | Fang et al. (2025), longitudinal randomized study of chatbot use and psychosocial outcomes (MIT Media Lab and OpenAI) | WP | Emotional reliance and wellbeing |
+
+## Stage 2 decisions
+
+| Question | Decision |
+| --- | --- |
+| Pilot module | Module 1 ([pilot design](https://claude.ai/code/artifact/e7cc1c29-4e15-4e08-b0ef-a6e91f848408)) |
+| Learning platform | D2L Brightspace |
+| Media mix | A combination: video, readings, interactive demos, hands-on practice |
+| Capstone grading | Peer review against a published rubric |
+| Total effort | 20 hours; 80% passing threshold on knowledge checks |
+| Review cycle | Every six months for all materials and activities |
 
 ***
 
