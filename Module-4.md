@@ -52,11 +52,19 @@ Module 4 follows the course pattern: one 3-minute introduction video, five curat
 
 **Balance principle:** every chapter presents documented benefits, documented harms and open questions, and labels evidence by tier, so learners from any background or viewpoint can engage with the material and reach their own conclusions.
 
+**Critical thinking in this module (SEATS check).** Claims about AI's social effects often outrun the evidence:
+
+- **Source:** who makes the claim, and what is their interest?
+- **Evidence:** measured exposure or measured job loss? Independent or company figures?
+- **Alternatives:** what does the strongest opposing view argue?
+- **Test:** check provenance, compare sources, recompute estimates.
+- **Stakes:** who is harmed if the claim is wrong, such as an applicant, a borrower or a voter?
+
 ## Chapter 4.1 — Work and the Economy
 
 **Hook:** If AI can do part of your job, does that mean your job is at risk, or that it is about to change?
 
-**Key points:** *exposure* (how many of a job's tasks AI could affect) is not the same as *displacement* (jobs lost) · the ILO's 2025 global index estimates that about one in four workers worldwide are in occupations with some generative-AI exposure, but only 3.3% fall in the highest-exposure group, with higher exposure for women (4.7%) than men (2.4%) and for clerical work · most jobs mix many tasks, so transformation is more likely than elimination · early U.S. payroll evidence points to a narrower but real effect: employment of 22–25-year-olds in the most AI-exposed occupations has fallen behind that of their peers in less-exposed jobs, mainly through reduced hiring, while experienced workers in the same occupations have held steady or grown · where AI complements workers rather than substitutes for them, employment is flat or rising · aggregate effects remain small and uncertain so far.
+**Key points:** *Exposure*, how many of a job's tasks AI could affect, is not the same as *displacement*, jobs actually lost. The ILO estimates that about one in four workers worldwide have some generative-AI exposure, but only 3.3% fall in the highest group, with higher exposure for women and for clerical work. Early U.S. payroll data point to a narrower effect: hiring of 22- to 25-year-olds in the most exposed occupations has fallen behind that of their peers, while experienced workers have held steady. Where AI complements workers, employment is flat or rising; overall effects remain small and uncertain.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -66,13 +74,13 @@ Module 4 follows the course pattern: one 3-minute introduction video, five curat
 | Optional | Eloundou, Manning, Mishkin & Rock, "GPTs are GPTs: Labor market impact potential of LLMs," *Science* 384, 1306–1308 ([doi:10.1126/science.adj0998](https://doi.org/10.1126/science.adj0998)) | Peer-reviewed · 2024 | Highly cited task-exposure study used by much of the later research |
 | Optional | [The 2026 AI Index Report, Economy chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) — Stanford HAI | Institutional report · 2026 | Productivity, adoption and investment trends in one place |
 
-**Hands-on:** pick your own occupation (or one you hope to enter). Using the Chapter 3.1 task list, mark which tasks AI could affect, which it could complement and which it is unlikely to touch. Is your job more "exposed" or more "augmented"?
+**Hands-on:** For your own occupation, mark which tasks AI could affect, complement or leave untouched. Is your job more "exposed" or more "augmented"?
 
 ## Chapter 4.2 — Bias and Fairness
 
 **Hook:** An algorithm never sees anyone's race, yet it systematically underestimates how sick some patients are. How can that happen?
 
-**Key points:** bias usually enters through data and design choices, not through explicit intent · *proxy variables* can carry bias: in a widely used U.S. health algorithm, using past health-care spending as a stand-in for health need meant that Black patients with the same predicted risk were sicker than white patients, because less had been spent on their care · *unrepresentative data* can produce unequal accuracy: commercial facial-analysis systems misclassified darker-skinned women far more often than lighter-skinned men · audits that break results down by group reveal problems that overall accuracy hides · fixes exist: in the health case, changing what the algorithm predicted greatly reduced the bias, and companies improved facial-analysis systems after the audit was published · fairness also involves trade-offs and value judgments, so who participates in design matters.
+**Key points:** Bias usually enters through data and design choices, not explicit intent. *Proxy variables* can carry it: a U.S. health algorithm used past spending as a stand-in for need, so Black patients with the same risk score were sicker than white patients. *Unrepresentative data* can cause unequal accuracy, as in facial-analysis systems that misclassified darker-skinned women far more often than lighter-skinned men. Audits by group reveal what overall accuracy hides, and fixes exist, although fairness also involves value judgments.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -81,7 +89,7 @@ Module 4 follows the course pattern: one 3-minute introduction video, five curat
 | Optional | Buolamwini & Gebru, [Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification](https://proceedings.mlr.press/v81/buolamwini18a.html), FAT\* 2018 | Peer-reviewed · 2018 | The audit itself, one of the most cited papers in AI fairness |
 | Optional | [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — the "fair, with harmful bias managed" characteristic | Government framework · 2023 | How a standards body defines and manages bias in practice |
 
-**Cases in hiring and lending (bridge to Chapter 4.5).** Hiring and credit are exactly the uses the EU AI Act classes as high-risk, so these cases show why regulators focus there and how different systems respond.
+**Cases in hiring and lending (bridge to Chapter 4.5).** The EU AI Act classes hiring and credit as high-risk; these cases show why.
 
 | Case | Domain | What happened | Status | Governance link | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -90,15 +98,15 @@ Module 4 follows the course pattern: one 3-minute introduction video, five curat
 | New York City Local Law 144 (in force July 2023) | Hiring | Employers using automated hiring tools for NYC jobs must commission an annual independent bias audit, publish a summary and notify candidates | In force; a December 2025 state audit found enforcement weak | First U.S. law mandating bias audits; a local example of transparency rules | [NY State Comptroller audit](https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools) |
 | Bartlett, Morse, Stanton & Wallace, "Consumer-lending discrimination in the FinTech era," *Journal of Financial Economics* (2022) | Lending | Latinx and Black borrowers with the same credit risk paid higher U.S. mortgage interest rates, costing them over $450 million a year; algorithmic FinTech lenders showed similar or smaller gaps than traditional lenders, depending on the loan type | Peer-reviewed evidence | Algorithms can reduce but not remove bias; credit scoring is EU high-risk, and U.S. fair-lending law already prohibits disparate impact | [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0304405X21002403) |
 
-**Discussion prompt (optional, D2L Discussions):** if a hiring tool were found to screen out older applicants, who should be responsible: the vendor that built it, the employer that used it, or both? How would the EU and U.S. approaches in Chapter 4.5 answer differently?
+**Discussion prompt (optional):** if a hiring tool screened out older applicants, who should be responsible: the vendor, the employer or both? How would the EU and U.S. approaches in Chapter 4.5 answer?
 
-**Hands-on:** ask your AI tool to generate short descriptions of five professionals (a nurse, an engineer, a CEO, a teacher, a pilot). Note any patterns in gender, age or background, then ask the tool to explain them.
+**Hands-on:** Ask your AI tool to describe five professionals (a nurse, an engineer, a CEO, a teacher, a pilot). Note any patterns in gender, age or background, then ask the tool to explain them.
 
 ## Chapter 4.3 — The Information Ecosystem
 
 **Hook:** A dramatic video of a public figure is spreading online. You have two minutes before you share it. What do you check?
 
-**Key points:** realistic synthetic images, audio and video are now cheap and fast to make · "AI detectors" that judge whether content is synthetic are unreliable and should not be trusted alone · *content provenance* takes the opposite approach: Content Credentials, an open standard from the C2PA coalition, attach a signed record of who made a file and how it was edited, including AI use · provenance proves origin when it is present, but its absence proves nothing, since many tools do not add it and it can be stripped · AI is also changing how people find news: in 2026, weekly use of AI chatbots for news rose to 10% globally (16% among under-35s), chatbot users are less likely to click through to original sources, and overall trust in news stands at 37% · practical habits: check the source before the content, look for the same claim elsewhere, and look for provenance where available.
+**Key points:** Realistic synthetic images, audio and video are now cheap to make, and "AI detectors" are unreliable on their own. *Content provenance* takes another approach: Content Credentials attach a signed record of who made a file and how it was edited. Their presence shows origin, but their absence proves nothing. AI is also changing news habits: in 2026, 10% of people worldwide used AI chatbots for news each week (16% of under-35s), chatbot users clicked through to sources less often, and trust in news stood at 37%. Check the source before the content, and look for the same claim elsewhere.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -107,13 +115,13 @@ Module 4 follows the course pattern: one 3-minute introduction video, five curat
 | Optional | [C2PA and Content Credentials Explainer](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html) — C2PA | Technical standard explainer · current | How provenance records are created and verified, for learners who want depth |
 | Optional | [AI and the Future of News](https://reutersinstitute.politics.ox.ac.uk/ai-journalism-future-news) — Reuters Institute | Research collection · ongoing | Ongoing research on how newsrooms and audiences use AI |
 
-**Hands-on:** pick one recent viral image or claim. Spend five minutes checking it: who first posted it, whether reliable outlets report it, and whether it carries Content Credentials.
+**Optional hands-on:** Spend five minutes checking one viral image or claim: who posted it first, do reliable outlets report it, and does it carry Content Credentials?
 
 ## Chapter 4.4 — The Material Footprint
 
 **Hook:** Is asking an AI a question like boiling a kettle, or like running a refrigerator for a day? How would you find out?
 
-**Key points:** a single AI text prompt uses little energy: Google reports its median Gemini text prompt in May 2025 used about 0.24 watt-hours and 0.26 milliliters of water, comparable to a few seconds of television · independent experts note that such figures depend on what is counted, for example whether water used to generate the electricity is included · image and especially video generation use far more energy than text · at global scale the totals are large: the International Energy Agency estimates data centers used about 485 TWh of electricity in 2025 and projects roughly 950 TWh by 2030, about 3% of global demand · impacts are local and uneven: data centers cluster in a few regions, where they strain grids and water supplies · the footprint also includes chips, minerals and electronic waste · good estimates state their assumptions and give a range, not a single number.
+**Key points:** A single text prompt uses little energy: Google reports about 0.24 watt-hours and 0.26 milliliters of water for its median prompt, though experts note that such figures depend on what is counted. Images, and especially video, use far more. At global scale the totals are large: data centers used about 485 TWh of electricity in 2025, projected to reach about 950 TWh by 2030, roughly 3% of world demand. Impacts concentrate where data centers cluster, and the footprint also includes chips, minerals and electronic waste. Good estimates state their assumptions and give a range.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -123,13 +131,13 @@ Module 4 follows the course pattern: one 3-minute introduction video, five curat
 | Optional | [Energy and AI](https://www.iea.org/reports/energy-and-ai) — International Energy Agency | Intergovernmental report · 2025 | The full report, with regional detail and energy-supply scenarios |
 | Optional | Luccioni, Jernite & Strubell, [Power Hungry Processing: Watts Driving the Cost of AI Deployment?](https://arxiv.org/abs/2311.16863), ACM FAccT 2024 | Peer-reviewed · 2024 | Independent measurements showing image generation uses far more energy than text tasks |
 
-**Hands-on:** estimate how many AI prompts you send in a typical week. Using a low and a high per-prompt figure from the readings, calculate a weekly range, then compare it with an everyday activity of similar energy use.
+**Hands-on:** Estimate your weekly prompts, multiply by a low and a high per-prompt figure from the readings, and compare the range with an everyday activity.
 
 ## Chapter 4.5 — Governing AI
 
 **Hook:** Your organization wants to use AI to screen job applicants. Which rules apply, and who decides?
 
-**Key points:** governments take different approaches, and the picture is changing quickly · *European Union:* the AI Act classifies AI by risk; bans on unacceptable practices, an AI-literacy duty for organizations that deploy AI, and rules for general-purpose models already apply; transparency duties, such as telling people they are interacting with AI and labeling AI-generated content, took effect on 2 August 2026; a 2026 amendment (the "Digital Omnibus") moved most high-risk obligations, which cover uses like hiring, credit and education (see the cases in Chapter 4.2), to December 2027, or August 2028 for AI built into regulated products · *United States:* there is no comprehensive federal AI law; a December 2025 executive order seeks to challenge and preempt state AI laws, but as of September 2026 preemption was unresolved and state laws remained in force · *voluntary frameworks:* the OECD AI Principles and the NIST AI Risk Management Framework guide many organizations worldwide · in practice, most people meet AI governance through their employer's or institution's AI policy.
+**Key points:** Approaches differ and change quickly. *European Union:* the AI Act classifies AI by risk. Bans on unacceptable practices, an AI-literacy duty and rules for general-purpose models already apply; transparency duties, such as labeling AI-generated content, began on 2 August 2026; most high-risk duties, covering uses like hiring, credit and education (see Chapter 4.2), now start in December 2027. *United States:* there is no comprehensive federal AI law, and a federal effort to preempt state laws remained unresolved in September 2026. *Voluntary frameworks* such as the OECD AI Principles and the NIST AI Risk Management Framework guide many organizations, and most people meet AI governance through their employer's policy.
 
 **International comparison (as of September 2026).** Major AI powers take four broad approaches: a comprehensive risk-based law (EU, South Korea), targeted binding rules on specific uses (China), guidelines plus existing laws (India, UK, Japan), and a law still in the legislature (Brazil). The U.S. remains a federal–state patchwork.
 
@@ -157,6 +165,15 @@ Two cross-cutting patterns are worth noticing: labeling or disclosure of AI-gene
 
 **Currency note:** this chapter is the most time-sensitive in the course. Facts are stated as of September 2026 and must be checked at every six-month review.
 
+## Before you move on: practical cautions
+
+- **Best practice:** Ask who is affected by an AI system, not only how well it performs on average.
+- **Common pitfall:** Treating one striking statistic about jobs, energy or bias as the whole story.
+- **Limitation:** Much evidence on AI's social effects is early, local or produced by interested parties, and laws differ by country and change quickly.
+- **Assumption to check:** "AI is neutral because it is mathematical." Models reflect the data, design choices and incentives behind them.
+
+**Takeaway:** For claims about society, the Source and Alternatives steps of SEATS matter most.
+
 ## Activities
 
 Module 4 has one two-part lab and a short re-run of the Personal Eval Set started in Module 3.
@@ -182,11 +199,11 @@ Module 4 has one two-part lab and a short re-run of the Personal Eval Set starte
 3. Calculate a monthly range in watt-hours and convert it to an everyday comparison.
 4. State two assumptions that most affect the result and one thing the estimate leaves out (for example, training, hardware or water).
 
-**Completion criteria:** provenance log complete for three items; footprint estimate with a low–high range, units and stated assumptions; a 200-word reflection on what was easy and hard to verify or estimate.
+**Completion criteria:** provenance log complete for three items; footprint estimate with a low–high range, units and stated assumptions; a 200-word reflection, organized by the five SEATS steps, on what was easy and hard to verify or estimate.
 
 ### Personal Eval Set re-run (about 15 minutes)
 
-Learners re-run their 10 test items from Module 3, ideally in the same tool, and record new scores alongside the old ones.
+Learners re-run their 6 test items from Module 3, ideally in the same tool, and record new scores alongside the old ones.
 
 - Note any score that changed and a possible reason (tool update, different wording, or chance).
 - Add one new item inspired by Module 4, for example a task that touches fairness or verification.
@@ -199,14 +216,13 @@ Module 4 adds Entries 7 and 8, which ask learners to place their own AI use in a
 
 **Entry 7 — My stake (after the introduction video)**
 
-- Of the five areas in this module (work, fairness, information, the planet, governance), which affects you most directly, and how?
-- Which do you know least about?
+- Which of this module's five areas affects you most directly, and which do you know least about?
 
 **Entry 8 — Weighing costs and benefits (after the lab)**
 
-- What did the provenance check and the footprint estimate change about how you see your own AI use?
-- Choose one societal issue from this module. State the strongest argument on each side, and the evidence you would need to decide.
-- Name one practice you will adopt, at work or at home, as a result of this module.
+- How did the lab change how you see your own AI use?
+- For one issue in this module, state the strongest argument on each side and the evidence you would need to decide.
+- Name one practice you will adopt as a result.
 
 Each entry is 150–250 words, submitted to the private Journal folder; completion is checked, not graded for content.
 
@@ -279,13 +295,13 @@ Module 4 reuses the course D2L structure; the new elements are two provided test
 - [ ] Chapter 4.3: update to the newest Reuters Institute Digital News Report; confirm the Content Credentials tool still works
 - [ ] Confirm the lab's test images still verify as expected
 - [ ] Verify every link and video; review quiz item statistics
-- [ ] Log changes in a learner-visible version note
+- [ ] Review the "practical cautions" section for accuracy; log changes in a learner-visible version note
 
 ## Open questions for the Module 4 build
 
-
 - [ ] Who will source the two lab test images (one with Content Credentials, one without), and confirm they can be used in the course?
+
 
 *** 
 Created: 10/04/2026 (C. Lizárraga) <br>
-Updated: 10/04/2026 (C. Lizárraga)
+Updated: 10/06/2026 (C. Lizárraga)
