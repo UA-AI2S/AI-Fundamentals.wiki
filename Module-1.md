@@ -26,6 +26,8 @@ By the end of Module 1, learners will be able to:
 4. **Distinguish** chat, multimodal, reasoning and tool-using AI systems by what they can do. *(Analyze)*
 5. **Predict, test and interpret** where a model succeeds or fails on everyday tasks. *(Evaluate)*
 
+6) **Use** the SEATS check (Source, Evidence, Alternatives, Test, Stakes) to decide whether to trust an AI output. *(Apply)*
+
 ## Module structure
 
 Module 1 opens with one 3-minute introduction video, then five self-paced chapters built on curated, freely available readings and YouTube videos, for about 240 minutes in total.
@@ -33,7 +35,7 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 | # | Component | Objective | What learners do | Minutes |
 | --- | --- | --- | --- | --- |
 | 0 | Module introduction video (instructor-recorded with slides, \~3 min) | All | Watch; write Field Journal Entry 1 | 15 |
-| 1.1 | Chapter: From Rules to Learning | 1 | Read a short course page; one curated video; one reading; browser demo | 30 |
+| 1.1 | Chapter: From Rules to Learning | 1 | Read a short course page; one core reading; browser demo | 30 |
 | 1.2 | Chapter: How a Language Model Writes | 2 | Course page; one curated video; one reading; interactive demo | 35 |
 | 1.3 | Chapter: Fluent Is Not the Same as True | 3 | Course page; one curated video; one reading; guided hallucination test | 30 |
 | 1.4 | Chapter: Beyond Chat | 4 | Course page; one curated video; one reading; try-it in own tool | 30 |
@@ -44,7 +46,7 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 
 **Introduction video (script outline, \~3 minutes)**
 
-1. *Hook (0:00–0:30):* the same question asked of an AI tool twice, producing two confident, different answers.
+1. *Hook (0:00–0:30):* the same question asked of an AI tool twice, producing two confident, different answers. Which one do you trust, and why? Introduce critical thinking and the SEATS check as the course's core skill.
 2. *The guiding question (0:30–1:15):* What kind of thing is this? Why a mental model matters more than tool tips.
 3. *The route (1:15–2:30):* five chapters, from how AI learns to where it fails.
 4. *The challenge (2:30–3:00):* the Predict the Failure activity, and an invitation to start the Field Journal.
@@ -53,26 +55,40 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 
 **Source selection criteria:** freely accessible without a paid subscription; authored by researchers, universities or established educators; highly cited or widely adopted in teaching; stable URL; captions available for videos. Every source carries its year so learners can judge currency.
 
+## Critical thinking: the SEATS check
+
+Critical thinking is the core skill of this course, because a fluent AI answer is not evidence that it is correct. You will use one short routine, the SEATS check, in every module.
+
+| Step | Question to ask about an AI output | Module 1 example |
+| --- | --- | --- |
+| **S**ource | Where does this come from? What was the model trained on, and could it know this? | Asking about last week's news (Predict the Failure, task 6) |
+| **E**vidence | What supports this answer? Are citations real and relevant? | Checking AI-generated references (Chapter 1.3) |
+| **A**lternatives | Could this be a confident guess, a pattern match or a hallucination? | Three different answers to the same question (Chapter 1.2) |
+| **T**est | Can I check it myself: another source, a calculation, my own knowledge? | Verifying the letter count or multiplication (Predict the Failure) |
+| **S**takes | What happens if it is wrong, and how much checking does that justify? | A fun fact vs. a figure in a work report |
+
+**How you will use it:** SEATS is summarized on a one-page reference card in D2L. Chapter 1.3 models it on a hallucinated citation, the activity asks you to apply it, and Journal Entry 1 records your starting point, which you revisit at the end of the course.
+
 ## Chapter 1.1 — From Rules to Learning
 
 **Hook:** How would you write rules to recognize a cat in any photo?
 
-**Key points:** symbolic AI wrote knowledge as explicit rules and broke in messy domains · machine learning finds patterns in examples · deep learning stacks many layers of simple units · foundation models are trained once at scale and adapted to many tasks · because modern AI is learned from data, its strengths and blind spots come from that data.
+**Key points:** Early AI followed hand-written rules and broke down in messy, real-world situations. Machine learning reverses the approach: systems learn patterns from examples. Deep learning stacks many layers of simple units, and foundation models are trained once at scale, then adapted to many tasks. Because modern AI learns from data, its strengths and blind spots come from that data.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
-| Core | [But what is a neural network? Deep learning, chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown (Grant Sanderson) | YouTube video, \~19 min · 2017 | The most widely used visual introduction to neural networks; tens of millions of views |
-| Optional | [Elements of AI, Chapter 1: What is AI?](https://course.elementsofai.com/) — University of Helsinki and MinnaLearn | Free online course text · ongoing | Non-technical definitions and philosophy of AI; adopted by universities and governments across Europe |
+| Core | [Elements of AI, Chapter 1: What is AI?](https://course.elementsofai.com/) — University of Helsinki and MinnaLearn | Free online course text · ongoing | Clear, non-technical definitions; adopted by universities and governments across Europe |
+| Optional | [But what is a neural network? Deep learning, chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown | YouTube video, \~19 min · 2017 | The best-known visual introduction to neural networks |
 | Optional | LeCun, Bengio & Hinton, "Deep learning," *Nature* 521, 436–444 ([doi:10.1038/nature14539](https://doi.org/10.1038/nature14539)) | Peer-reviewed review · 2015 | Foundational, highly cited overview by three Turing Award recipients |
-| Optional | Bommasani et al., [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258) — Stanford CRFM | Report (preprint) · 2021 | Coined and defined "foundation model"; read the introduction only |
+| Optional | Bommasani et al., [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258) — Stanford CRFM | Report (preprint) · 2021 | Coined the term "foundation model"; read the introduction only |
 
-**Hands-on:** train an image classifier in the browser with [Teachable Machine](https://teachablemachine.withgoogle.com/), then test it on an example it was not trained on.
+**Hands-on:** Train an image classifier in your browser with [Teachable Machine](https://teachablemachine.withgoogle.com/), then test it on an image it has never seen.
 
 ## Chapter 1.2 — How a Language Model Writes
 
 **Hook:** Finish this sentence: "The capital of France is…" How did you know?
 
-**Key points:** text is split into tokens, and the model assigns a probability to every possible next token · pretraining is next-token prediction over very large text collections · post-training (instruction tuning, human feedback) turns a base model into an assistant · generation repeats prediction one token at a time, so answers vary · training happens once; inference happens at every use.
+**Key points:** A language model splits text into tokens and assigns a probability to every possible next token. Pretraining teaches this prediction on vast text collections; post-training, through instruction tuning and human feedback, turns the base model into an assistant. Because answers are generated one token at a time from probabilities, they vary. Training happens once; inference happens every time you use the model.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -82,13 +98,13 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 | Optional | [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) — Andrej Karpathy | YouTube video, \~3.5 h · 2025 | Full training stack for a general audience; assign by chapter markers |
 | Optional | Ouyang et al., [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | Peer-reviewed (NeurIPS) · 2022 | The InstructGPT paper behind modern chat assistants; read the abstract and Figure 2 |
 
-**Hands-on:** type a sentence into [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) (Georgia Tech) and watch next-token probabilities change with temperature; then ask your own AI tool the same question three times and compare.
+**Hands-on:** Type a sentence into [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) and watch the next-token probabilities change. Then ask your own AI tool the same question three times and compare the answers.
 
 ## Chapter 1.3 — Fluent Is Not the Same as True
 
 **Hook:** Ask your AI tool for three sources on a niche topic in your field. Are they real?
 
-**Key points:** the model produces plausible text, not verified truth · hallucinations are most likely for rare facts, precise citations, numbers and recent events · training and evaluation that reward guessing over admitting uncertainty encourage confident errors · retrieval, web search and stated uncertainty reduce but do not remove the risk · verification remains a human responsibility.
+**Key points:** Language models produce plausible text, not verified truth. Their errors, called hallucinations, are most likely with rare facts, citations, numbers and recent events, partly because training and evaluation reward confident guessing over admitting uncertainty. Web search and citations reduce the risk but do not remove it; verification remains your responsibility.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -97,13 +113,13 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 | Optional | Ji et al., "Survey of Hallucination in Natural Language Generation," *ACM Computing Surveys* 55(12) ([doi:10.1145/3571730](https://doi.org/10.1145/3571730)) | Peer-reviewed survey · 2023 | The most cited survey on the topic; for learners who want the research landscape |
 | Optional | Bender, Gebru, McMillan-Major & Shmitchell, "On the Dangers of Stochastic Parrots," FAccT ([doi:10.1145/3442188.3445922](https://doi.org/10.1145/3442188.3445922)) | Peer-reviewed · 2021 | Influential critique of fluency without grounding; frames the debate learners will meet in the media |
 
-**Hands-on:** repeat the hook with your own tool, then check each source against Google Scholar or a library database using a five-step verification checklist (exists? authors? year? venue? claim supported?).
+**Hands-on:** Repeat the hook in your own tool, then check each source in Google Scholar or a library database. Does it exist? Are the authors, year and journal correct? Does it support the claim?
 
 ## Chapter 1.4 — Beyond Chat: Seeing, Reasoning, Acting
 
 **Hook:** What can your AI tool do today that it could not do two years ago?
 
-**Key points:** multimodal systems take in and produce images, audio and documents · reasoning models spend extra computation working through a problem before answering · tool use lets models search, run code and operate software, and agents chain these steps toward a goal · longer context lets models work with whole documents · more autonomy means more to supervise (developed in Module 3).
+**Key points:** Today's systems go well beyond chat. Multimodal models work with images, audio and documents; reasoning models spend extra computation on a problem before answering; and agents use tools such as search, code and software to complete multi-step tasks. More autonomy means more to supervise, a theme Module 3 develops.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -113,13 +129,13 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 | Optional | Wei et al., [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) | Peer-reviewed (NeurIPS) · 2022 | Highly cited origin of step-by-step reasoning in language models |
 | Optional | Yao et al., [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | Peer-reviewed (ICLR) · 2023 | Highly cited foundation of tool-using agents |
 
-**Hands-on:** do one task three ways in your own tool (plain chat, with an uploaded file, with web search if available) and note what changed in the answer and its sources.
+**Optional hands-on:** Try one task three ways in your tool (plain chat, with an uploaded file, with web search) and note what changes.
 
 ## Chapter 1.5 — The Jagged Frontier
 
 **Hook:** Can a model that passes professional exams fail to count letters in a word?
 
-**Key points:** AI capability is uneven, excellent at some hard tasks and unreliable at some easy ones · the boundary does not follow human intuition about difficulty · in a preregistered experiment with 758 Boston Consulting Group consultants, AI raised productivity and quality on tasks inside the frontier, but on a task outside it AI users were 19 percentage points less likely to reach the correct answer · the frontier moves with each model release, so personal testing beats general rules.
+**Key points:** AI capability is uneven: excellent at some hard tasks, unreliable at some easy ones, and the boundary rarely matches human intuition. In a study of 758 consultants, AI improved speed and quality on tasks inside this "jagged frontier" but cut correct answers by 19 percentage points on a task just outside it. Because the frontier shifts with each release, testing AI on your own tasks beats general rules.
 
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
@@ -127,21 +143,29 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 | Optional | Dell'Acqua et al., [Navigating the Jagged Technological Frontier](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf), *Organization Science* | Peer-reviewed · 2026 (working paper 2023) | The published study; read the abstract and the figures |
 | Optional | [The 2026 AI Index Report, Economy chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) — Stanford HAI | Institutional report · 2026 | Summarizes productivity gains across studies, and why gains shrink on deeper reasoning tasks |
 
-**Hands-on:** a five-item self-check placing everyday tasks inside or outside the frontier, with explanations; this leads directly into the Predict the Failure activity.
+**Hands-on:** A five-item self-check: is each everyday task inside or outside the frontier? This leads directly into the activity.
 
 No curated video is assigned in this chapter; the core essay carries the concept, and the activity makes it concrete.
 
+## Before you move on: practical cautions
+
+- **Best practice:** Treat every AI answer as a well-written first draft: useful, but unverified.
+- **Common pitfall:** Trusting an answer more because it is confident, detailed or neatly formatted.
+- **Limitation:** Models cannot reliably tell you when they are wrong; a confident tone is not evidence.
+- **Assumption to check:** "Newer models don't hallucinate." Error rates fall with each generation, but errors persist, especially with citations, numbers and recent events.
+
+**Takeaway:** When the stakes rise, run the full SEATS check.
+
 ## Signature activity: Predict the Failure
 
-Learners forecast how their own AI tool will perform on ten tasks, test each one, and reflect on where their intuition about AI was wrong. Results will differ by tool and date; the value lies in the gap between prediction and outcome.
+Predict how your AI tool will handle ten tasks, test each one, and reflect on where your expectations were wrong. Results vary by tool; what matters is the gap between prediction and outcome.
 
 **Steps (about 60 minutes)**
 
-1. Before testing, rate each task: *Will succeed*, *Will partly succeed*, or *Will fail*, with a one-line reason.
-2. Run each task in your own AI tool, in a fresh conversation, using the wording provided.
+1. Before testing, predict each result (succeed, partly succeed or fail) with a one-line reason.
+2. Run each task in a fresh conversation.
 3. Record the outcome and how you verified it.
-4. Answer the three reflection questions.
-5. Submit the completed template to the D2L assignment folder.
+4. Answer the reflection questions and submit in D2L.
 
 **Task set (learner template)**
 
@@ -160,9 +184,9 @@ Learners forecast how their own AI tool will perform on ten tasks, test each one
 
 **Reflection questions**
 
-1. Where was your prediction most wrong, and what had you assumed about how the model works?
-2. Which failures would you not have noticed without verification?
-3. Using Chapters 1.2–1.5, explain one success and one failure in mechanistic terms.
+1. Where was your prediction most wrong, and what had you assumed?
+2. Which failures would you have missed without checking?
+3. Using Chapters 1.2–1.5, explain one success and one failure. Then apply the SEATS check to one answer you would otherwise have accepted.
 
 **Completion criteria:** all ten rows completed, each with a verification method; reflections of at least 75 words each; a statement of which AI tool and version were used and how AI assisted the submission, if at all.
 
@@ -172,21 +196,21 @@ Module 1 opens the Field Journal with two entries that set a baseline the learne
 
 **Entry 1 — Baseline (after the introduction video)**
 
-- Which AI tools do you use now, for what, and how often?
-- On a scale of 1–5, how much do you trust their output? Why?
+- Which AI tools do you use, for what, and how often? How much do you trust them (1–5), and why?
 - Describe one time AI helped you and one time it misled you.
+- Rate yourself from 1 (never) to 5 (always) on each SEATS step: how often do you check source, evidence, alternatives, test and stakes before trusting an AI answer? You will re-rate yourself in Entry 10.
 
 **Entry 2 — Revised model (after the activity)**
 
 - In your own words, what is a language model doing when it answers you?
-- Which one belief about AI changed during this module, and what evidence changed it?
-- Name one task in your work you will now verify more carefully, and one you will delegate with more confidence.
+- Which belief about AI changed during this module, and what evidence changed it?
+- Name one task you will now verify more carefully and one you will delegate more confidently.
 
 Each entry is 150–250 words, submitted to the private Journal folder; completion is checked, not graded for content.
 
 ## Knowledge check
 
-The quiz draws 12 items from a pool of 24, weighted toward application and scenarios; passing is 80%, with unlimited retakes and feedback on each item.
+The quiz draws 12 items from a pool of 24, weighted toward application and scenarios, with at least two items per attempt asking learners to apply a SEATS step to a short AI output; passing is 80%, with unlimited retakes and feedback on each item.
 
 | Objective | Items per attempt | Pool size | Item type |
 | --- | --- | --- | --- |
@@ -258,9 +282,14 @@ Module 1 is reviewed every six months; Chapter 1.4, the curated source lists and
 - [ ] Verify every curated reading, YouTube video and demo still works and is free to access; replace superseded editions, such as the annual AI Index
 - [ ] Review quiz item statistics; revise items with very high or very low success rates
 - [ ] Update the glossary for new terms
-- [ ] Log changes in a version note visible to learners
+- [ ] Review the "practical cautions" section for accuracy; log changes in a version note visible to learners
+
+## Open questions for the Module 1 build
+
+- [ ] Should the Predict the Failure template be a downloadable .docx, a D2L online form, or both?
+
 
 ***
 
 Created: 10/04/2026 (C. Lizárraga) <br>
-Updated: 10/04/2026 (C. Lizárraga)
+Updated: 10/06/2026 (C. Lizárraga)
