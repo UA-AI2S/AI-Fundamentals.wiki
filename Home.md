@@ -1,7 +1,5 @@
 # AI Fundamentals for Professionals — Course Blueprint (Stage 1)
 
-# AI Fundamentals for Professionals — Course Blueprint (Stage 1)
-
 Oct 4, 2026 · @Carlos Lizarraga
 
 ## Course overview
@@ -10,7 +8,7 @@ This course teaches judgment about AI, not proficiency with any single tool: lea
 
 | Element | Decision |
 | --- | --- |
-| Audience | Professionals and students across disciplines, inside and outside the University of Arizona; basic science literacy assumed |
+| Audience | Professionals and students across disciplines, basic science literacy assumed |
 | Delivery | Fully online, asynchronous, self-paced; open to anyone on the Internet |
 | Credential | Certificate of completion (requirements below) |
 | Tools | Learners use their own AI tools, paid or free tier; no university tools provided |
