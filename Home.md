@@ -1,6 +1,8 @@
 # AI Fundamentals for Professionals — Course Blueprint
 
-Oct 4, 2026 · @Carlos Lizarraga
+<img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_Fundamentals_for_Professionals.png" width=1000>
+
+***
 
 ## Course overview
 
