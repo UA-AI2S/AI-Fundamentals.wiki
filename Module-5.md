@@ -75,7 +75,7 @@ The capstone closes this thread: you apply SEATS to your own choices and compare
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
 | Core | [Study exposes privacy risks of AI chatbot conversations](https://news.stanford.edu/stories/2025/10/ai-chatbot-privacy-concerns-risks-research) — Stanford Report (Stanford HAI) | University research summary · 2025 | Plain-language findings and recommendations from the first systematic review of frontier developers' privacy policies |
-| Optional | King et al., *User Privacy and Large Language Models: An Analysis of Frontier Developers' Privacy Policies* | Preprint · 2025 | The full study behind the summary |
+| Optional | [King et al., *User Privacy and Large Language Models: An Analysis of Frontier Developers' Privacy Policies*](https://ojs.aaai.org/index.php/AIES/article/view/36646) | Preprint · 2025 | The full study behind the summary |
 | Optional | [Jen King's testimony before the U.S. House Energy and Commerce Committee](https://hai.stanford.edu/policy/jen-kings-testimony-before-the-us-house-committee-on-energy-and-commerce-oversight-and-investigations-subcommittee) — Stanford HAI | Congressional testimony · 2025 | Policy recommendations on training opt-outs, sensitive data and children's data |
 
 **Hands-on:** List the AI tools you use and what personal or work data you have shared with each; you will need this list for the privacy audit.
