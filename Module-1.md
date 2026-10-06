@@ -1,6 +1,5 @@
-# Module 1 — How Modern AI Works: Pilot Design (Stage 2)
+# Module 1 — How Modern AI Works: Pilot Design 
 
-Oct 4, 2026 · @Carlos Lizarraga
 
 ## Module at a glance
 
