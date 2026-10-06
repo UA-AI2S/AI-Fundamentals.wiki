@@ -1,4 +1,4 @@
-# AI Fundamentals for Professionals — Course Blueprint (Stage 1)
+# AI Fundamentals for Professionals — Course Blueprint
 
 Oct 4, 2026 · @Carlos Lizarraga
 
