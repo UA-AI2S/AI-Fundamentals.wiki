@@ -20,7 +20,6 @@ By the end of Module 4, learners will be able to:
 3. **Apply** provenance and verification tools to judge whether media is authentic or synthetic. *(Apply)*
 4. **Estimate** the energy footprint of an AI workflow with stated uncertainty, and place it in context. *(Evaluate)*
 5. **Compare** major approaches to governing AI and identify which apply to their own work. *(Analyze)*
-
 6) **Apply** the SEATS check to claims about AI's social effects. *(Apply)*
 
 ## Module structure
