@@ -11,10 +11,10 @@ This course teaches judgment about AI, not proficiency with any single tool: lea
 
 | Element | Decision |
 | --- | --- |
-| Audience | Professionals and students across disciplines, inside and outside the University of Arizona; basic science literacy assumed |
-| Delivery | Fully online, asynchronous, self-paced on Arizona Online's open D2L platform (separate from UA's main D2L), which provides its own registration, staff and learner support; open to anyone interested in lifelong learning |
+| Audience | Professionals and students across disciplines; basic science literacy assumed |
+| Delivery | Fully online, asynchronous, self-paced on Arizona Online's open D2L platform, which provides its own registration, staff and learner support; open to anyone interested in lifelong learning |
 | Credential | Certificate of completion (requirements below) |
-| Tools | Learners use their own AI tools, paid or free tier; no university tools provided |
+| Tools | Learners use their own AI tools, paid or free tier |
 | Technical depth | Intermediate and conceptual; terms supported by a course glossary and optional readings |
 | Structure | Five modules; three course-spanning threads; one capstone |
 
