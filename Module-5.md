@@ -1,6 +1,6 @@
-# Module 5 — AI in Personal Life, and Capstone: Design 
+# Module 5 — AI in Personal Life, and Capstone
 
-Oct 5, 2026 · @Carlos Lizarraga
+***
 
 ## Module at a glance
 
