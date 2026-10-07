@@ -4,6 +4,7 @@
 
 ***
 
+
 ## Module at a glance
 
 Module 1 gives every learner a working mental model of modern AI in about 4 hours, and ends with them testing that model against their own AI tool.
@@ -16,7 +17,7 @@ Module 1 gives every learner a working mental model of modern AI in about 4 hour
 | Platform | D2L Brightspace, asynchronous, self-paced |
 | Media mix | One 3-minute module introduction video; curated readings and YouTube videos per chapter; interactive web demos; hands-on practice with the learner's own AI tool |
 | Graded work | Knowledge check (80% to pass, retakes allowed); Predict the Failure submission; two Field Journal entries |
-| Prerequisite | None; this module unlocks Modules 2–5 |
+| Prerequisite | None. Module 2 unlocks once the quiz is passed and the activity and Journal Entries 1–2 are submitted |
 
 **Learning objectives**
 
@@ -36,15 +37,16 @@ Module 1 opens with one 3-minute introduction video, then five self-paced chapte
 
 | # | Component | Objective | What learners do | Minutes |
 | --- | --- | --- | --- | --- |
-| 0 | Module introduction video (instructor-recorded with slides, \~3 min) | All | Watch; write Field Journal Entry 1 | 15 |
-| 1.1 | Chapter: From Rules to Learning | 1 | Read a short course page; one core reading; browser demo | 30 |
-| 1.2 | Chapter: How a Language Model Writes | 2 | Course page; one curated video; one reading; interactive demo | 35 |
-| 1.3 | Chapter: Fluent Is Not the Same as True | 3 | Course page; one curated video; one reading; guided hallucination test | 30 |
-| 1.4 | Chapter: Beyond Chat | 4 | Course page; one curated video; one reading; try-it in own tool | 30 |
-| 1.5 | Chapter: The Jagged Frontier | 5 | Course page; one reading; self-check | 25 |
-| A | Activity: Predict the Failure | 5 | Template; own AI tool; submission | 60 |
-| J | Field Journal Entry 2 | 3, 5 | Guided prompts | 5 |
-| Q | Knowledge check | 1–5 | Auto-graded quiz, 12 items | 15 |
+| 0 | Module introduction video (instructor-recorded with slides, \~3 min) | All | Watch; download the SEATS reference card; write Field Journal Entry 1 | 15 |
+| 1.1 | Chapter: From Rules to Learning | 1 | Course page; one core reading; browser demo | 25 |
+| 1.2 | Chapter: How a Language Model Writes | 2 | Course page; one core video; two sections of one core reading; interactive demo | 35 |
+| 1.3 | Chapter: Fluent Is Not the Same as True | 3, 6 | Course page; one core video; one core reading; guided hallucination test | 30 |
+| 1.4 | Chapter: Beyond Chat | 4 | Course page; one core video; one core reading; optional try-it | 25 |
+| 1.5 | Chapter: The Jagged Frontier | 5 | Course page; one core reading; self-check; practical cautions | 25 |
+| A | Activity: Predict the Failure | 5, 6 | Template; own AI tool; submission | 60 |
+| J | Field Journal Entry 2 | 3, 5 | Guided prompts | 10 |
+| Q | Knowledge check | 1–6 | Auto-graded quiz, 12 items | 15 |
+|  | **Total** |  |  | **240** |
 
 **Introduction video (script outline, \~3 minutes)**
 
@@ -212,7 +214,7 @@ Each entry is 150–250 words, submitted to the private Journal folder; completi
 
 ## Knowledge check
 
-The quiz draws 12 items from a pool of 24, weighted toward application and scenarios, with at least two items per attempt asking learners to apply a SEATS step to a short AI output; passing is 80%, with unlimited retakes and feedback on each item.
+The quiz draws 12 items from a pool of 24, weighted toward application and scenarios, with at least two items per attempt asking learners to apply a SEATS step to a short AI output (Objective 6, drawn from the scenario rows below); passing is 80%, with unlimited retakes and feedback on each item.
 
 | Objective | Items per attempt | Pool size | Item type |
 | --- | --- | --- | --- |
@@ -268,7 +270,7 @@ Each Module 1 element maps to a standard D2L Brightspace tool, with release cond
 | Field Journal | Assignments (private folder) | One folder for the whole course, two submissions in Module 1 |
 | Knowledge check | Quizzes, with a question pool | 12 of 24 items drawn at random; 80% pass; unlimited attempts |
 | Optional peer exchange | Discussions | "My biggest surprise" thread; optional, not graded |
-| Sequencing | Release Conditions | Module 2 unlocks after the quiz is passed and the activity submitted |
+| Sequencing | Release Conditions | Module 2 unlocks after the quiz is passed and the activity and Journal Entries 1–2 are submitted |
 | Progress and certificate | Completion tracking and Awards | Module 1 badge on completion; certificate awarded after all modules and the capstone |
 
 **Peer review of the capstone:** D2L's native peer-assessment options vary by institution and license; options include a built-in or integrated peer-review tool, or a structured Discussions workflow with the rubric. This decision is needed before Module 5, not before the pilot.
@@ -285,10 +287,6 @@ Module 1 is reviewed every six months; Chapter 1.4, the curated source lists and
 - [ ] Review quiz item statistics; revise items with very high or very low success rates
 - [ ] Update the glossary for new terms
 - [ ] Review the "practical cautions" section for accuracy; log changes in a version note visible to learners
-
-## Open questions for the Module 1 build
-
-- [ ] Should the Predict the Failure template be a downloadable .docx, a D2L online form, or both?
 
 
 ***
