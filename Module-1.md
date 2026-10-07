@@ -11,13 +11,6 @@ Module 1 gives every learner a working mental model of modern AI in about 4 hour
 
 **Guiding question:** What kind of thing is this?
 
-| Element | Decision |
-| --- | --- |
-| Effort budget | About 4 hours of the 20-hour course |
-| Platform | D2L Brightspace, asynchronous, self-paced |
-| Media mix | One 3-minute module introduction video; curated readings and YouTube videos per chapter; interactive web demos; hands-on practice with the learner's own AI tool |
-| Graded work | Knowledge check (80% to pass, retakes allowed); Predict the Failure submission; two Field Journal entries |
-| Prerequisite | None. Module 2 unlocks once the quiz is passed and the activity and Journal Entries 1–2 are submitted |
 
 **Learning objectives**
 
