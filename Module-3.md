@@ -1,6 +1,8 @@
-# Module 3 — Working with AI: Design
+# Module 3 — Working with AI
 
-Oct 4, 2026 · @Carlos Lizarraga
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_Collaboration_Workflow_Guide.png" width=1000>
+
+*** 
 
 ## Module at a glance
 
