@@ -4,19 +4,12 @@
 
 ***
 
+
 ## Module at a glance
 
 Module 5 brings the course home: learners examine how AI touches their privacy, judgment, relationships and learning, then pull everything together in a peer-reviewed Personal AI Use Charter, in about 4 hours plus the capstone.
 
 **Guiding question:** What kind of relationship do I want with AI?
-
-| Element | Decision |
-| --- | --- |
-| Effort budget | About 4 hours for the module, including the capstone; peer review adds about 30 minutes |
-| Platform | D2L Brightspace, asynchronous, self-paced; unlocked after Module 4 |
-| Media mix | One instructor-recorded introduction video (\~3 min, with slides); curated readings and YouTube videos per chapter, linked from D2L; hands-on practice with the learner's own AI tool |
-| Graded work | Knowledge check (80% to pass); Sycophancy Probe and privacy audit; capstone charter (peer-reviewed); two peer reviews given; final Field Journal entries |
-| Sensitivity | Chapter 5.3 discusses emotional wellbeing; the page lists support resources and makes clear the course is not a substitute for professional help |
 
 **Learning objectives**
 
@@ -30,24 +23,27 @@ By the end of Module 5, learners will be able to:
 
 6) **Demonstrate** growth in critical thinking about AI by applying the SEATS check in the capstone and comparing their own SEATS habits at the start and end of the course. *(Evaluate)*
 
+7. **Evaluate** claims about AI's future impact by separating evidence from forecasts, hype and doom. *(Evaluate)*
+
 ## Module structure
 
-Module 5 keeps the course pattern but shortens the chapters to make room for the capstone, which is drafted across Modules 3–5 and completed here; the module and capstone take about 270 minutes in total.
+Module 5 keeps the course pattern but shortens the chapters to make room for the capstone, which is drafted across Modules 3–5 and completed here; the module, capstone and peer review take about 240 minutes in total. The knowledge check comes before the capstone, so the capstone and peer review are the last steps of the course.
 
 | # | Component | Objective | What learners do | Minutes |
 | --- | --- | --- | --- | --- |
 | 0 | Module introduction video (instructor-recorded with slides, \~3 min) | All | Watch; write Field Journal Entry 9 | 10 |
-| 5.1 | Chapter: Your Data and AI | 1 | Course page; one core reading | 20 |
-| 5.2 | Chapter: The Agreeable Machine | 2 | Course page; two short core readings | 20 |
-| 5.3 | Chapter: AI Companions and Wellbeing | 3 | Course page; one core reading | 20 |
-| 5.4 | Chapter: Learning with AI | 4 | Course page; two short core readings | 20 |
-| 5.5 | Chapter: Reading the Future | All | Course page; two short core readings | 20 |
+| 5.1 | Chapter: Your Data and AI | 1 | Course page; one core reading | 15 |
+| 5.2 | Chapter: The Agreeable Machine | 2 | Course page; two short core readings | 25 |
+| 5.3 | Chapter: AI Companions and Wellbeing | 3 | Course page; one core reading; private reflection | 15 |
+| 5.4 | Chapter: Learning with AI | 4 | Course page; two short core readings; optional hands-on | 15 |
+| 5.5 | Chapter: Reading the Future | 7 | Course page; one core reading; practical cautions | 15 |
 | A | Activity: Sycophancy Probe and privacy audit | 1, 2 | Run the probe; audit settings | 30 |
-| E | Personal Eval Set, final run | — | Re-run items; summarize change since Module 3 | 10 |
-| C | Capstone: Personal AI Use Charter | 5 | Write and submit the charter | 60 |
-| P | Peer review | 5 | Review two classmates' charters with the rubric | 30 |
-| J | Field Journal Entry 10 | All | Course reflection | 10 |
-| Q | Knowledge check | 1–4 | Auto-graded quiz, 10 items | 20 |
+| E | Personal Eval Set, final run | — | Re-run your items; summarize change since Module 3 | 10 |
+| Q | Knowledge check | 1–4, 7 | Auto-graded quiz, 10 items | 15 |
+| C | Capstone: Personal AI Use Charter | 5, 6 | Complete the charter from your Entry 6 and 8 drafts | 50 |
+| P | Peer review | 5 | Calibrate, then review two classmates' charters | 30 |
+| J | Field Journal Entry 10 | All | Course reflection and SEATS re-rating | 10 |
+|  | **Total** |  |  | **240** |
 
 **Introduction video (script outline, \~3 minutes)**
 
@@ -56,7 +52,7 @@ Module 5 keeps the course pattern but shortens the chapters to make room for the
 3. *The route (1:15–2:30):* privacy, agreeable machines, companionship, learning and the future.
 4. *The finish (2:30–3:00):* the capstone charter, which turns the whole course into a personal plan, reviewed by two peers.
 
-**Effort note:** the module runs about 30 minutes over the 4-hour norm because of peer review; the course total remains about 20 hours, since the capstone was planned outside the five module budgets.
+**Effort note:** chapters are shorter in this module to make room for the capstone and peer review, keeping the module at about 4 hours and the course at about 20 hours.
 
 **Critical thinking in this module (SEATS check).** Personal use is where SEATS is easiest to skip:
 
@@ -77,7 +73,7 @@ The capstone closes this thread: you apply SEATS to your own choices and compare
 | Role | Source | Type · year | Why it is here |
 | --- | --- | --- | --- |
 | Core | [Study exposes privacy risks of AI chatbot conversations](https://news.stanford.edu/stories/2025/10/ai-chatbot-privacy-concerns-risks-research) — Stanford Report (Stanford HAI) | University research summary · 2025 | Plain-language findings and recommendations from the first systematic review of frontier developers' privacy policies |
-| Optional | [King et al., *User Privacy and Large Language Models: An Analysis of Frontier Developers' Privacy Policies*](https://ojs.aaai.org/index.php/AIES/article/view/36646) | Preprint · 2025 | The full study behind the summary |
+| Optional | King et al., *User Privacy and Large Language Models: An Analysis of Frontier Developers' Privacy Policies* | Preprint · 2025 | The full study behind the summary |
 | Optional | [Jen King's testimony before the U.S. House Energy and Commerce Committee](https://hai.stanford.edu/policy/jen-kings-testimony-before-the-us-house-committee-on-energy-and-commerce-oversight-and-investigations-subcommittee) — Stanford HAI | Congressional testimony · 2025 | Policy recommendations on training opt-outs, sensitive data and children's data |
 
 **Hands-on:** List the AI tools you use and what personal or work data you have shared with each; you will need this list for the privacy audit.
@@ -206,7 +202,7 @@ The capstone asks each learner to write a practical, evidence-based charter for 
 7. **Review plan.** When you will revisit this charter, and what event, such as a new tool, a new role or a mistake, would prompt an earlier review.
 8. **AI-use disclosure.** How, if at all, you used AI to prepare this charter.
 
-**Due:** at the end of Module 5, followed by a peer-review window (see next section).
+**Due:** at the end of Module 5, after the knowledge check, followed by the peer-review window (see next section). Start from your drafts in Journal Entries 6 and 8.
 
 ## Capstone peer-review rubric and process
 
@@ -235,11 +231,73 @@ Each charter is scored by two peers on six criteria, 4 points each, for a total 
 
 **Privacy:** charters are shared only with assigned peer reviewers and the instructor. Learners are reminded to leave out confidential work details and personal information they do not want peers to see.
 
-**Low-enrollment fallback:** if too few learners are active to assign reviews within the window, the instructor or a trained reviewer completes the second review.
+**Rolling reviews and fallback:** because the course is self-paced, D2L assigns charters to reviewers on a rolling basis as they are submitted, within a 14-day review window. If no peer charter is available to you within 7 days, or your charter has not received two reviews within 14 days, the instructor or a trained reviewer completes the missing review, so no learner waits indefinitely for the certificate.
+
+**Backup method if Arizona Online's D2L has no native peer-assessment tool:** structured self-assessment combined with small-group peer review in Discussions.
+
+1. **Submit and self-assess.** Learners submit the charter to an Assignments folder and score it against the same rubric, justifying each score in one sentence.
+2. **Join a review group.** D2L Groups places learners, as they reach the capstone, into groups of three with self-enrollment ("next available group"), so groups fill on a rolling basis.
+3. **Review in a private group topic.** Each learner posts the charter in the group's private Discussions topic and reviews the other two, using a reply template with the six rubric scores and the three feedback comments.
+4. **Score and moderate.** The final score is the average of the two peer scores. The instructor moderates when the self-score and peer average differ by 4 or more points, when a review is missing after 14 days, or when the moderation triggers above apply.
+
+This backup uses only standard D2L tools (Assignments, rubrics, Groups, Discussions), gives every learner a self-assessment that also builds the evaluation skill, and keeps instructor time focused on flagged cases and a random 10% spot-check each term.
+
+**Keeping your charter:** learners write the charter in the provided .docx template and can download their final submission and peer feedback from D2L. The course-completion page reminds learners to save both before their course access ends, so the charter can serve as a living document after the course.
+
+### Calibration sample charter (instructor-provided)
+
+Learners score this fictional charter before their peer reviews and then compare their scores with the instructor's key. It is written to be typical rather than ideal: it passes, with one exemplary criterion and one developing criterion, so learners practice telling the score levels apart.
+
+**Personal AI Use Charter — Jordan Reyes (fictional), community health program coordinator**
+
+**1. Context.** I coordinate a diabetes-prevention program at a county health department, working with a team of four. I use my department's approved enterprise AI assistant at work and a free-tier chat assistant at home. Most of my AI use is writing, summarizing research and translating outreach material.
+
+**2. Delegation map.**
+
+| Task | Zone | Reason |
+| --- | --- | --- |
+| Drafting reminder emails to participants | Delegate | Low stakes, easy to check, and I use templates with no personal data |
+| First drafts of grant progress reports | Collaborate | AI drafts the structure; I supply the data, the interpretation and the final wording |
+| Summarizing new journal articles for team meetings | Verify first | My Eval Set summaries scored well, but one invented a statistic |
+| Translating flyers into Spanish | Verify first | Fluent, but health terms need a check by a native-speaking colleague |
+| Analyzing participant outcome data | Keep human | Contains health information, and it is a skill I need to keep |
+| Deciding which neighborhoods get outreach funding | Keep human | An equity decision with known risks of biased proxies |
+
+**3. Evidence.** The jagged-frontier study (Mollick; Dell'Acqua et al.) showed that consultants did worse when they used AI on a task just outside its frontier, so I test AI on my own tasks rather than trusting general claims. My Personal Eval Set scored 8/12 in Module 3, 9/12 in Module 4 and 10/12 in Module 5. Summaries improved, but the citation item failed in all three runs, which matches Kalai et al.'s argument that hallucination is built into how models are trained and evaluated. Obermeyer et al. showed that an algorithm using health costs as a proxy for need under-served Black patients, which is why funding decisions stay human. Budzyń et al.'s deskilling study is why I keep analyzing data myself.
+
+**Applying SEATS to one decision: should AI summarize articles for my team?**
+
+- *Source:* the summary comes from the assistant, which may mix the attached paper with its training data.
+- *Evidence:* four of my six Eval Set summary runs scored 2/2; one included a statistic that was not in the paper.
+- *Alternatives:* my test papers were well known; newer or more technical papers may fail more often.
+- *Test:* I check every number and claim in the summary against the abstract and tables.
+- *Stakes:* a wrong number could reach program decisions, so the task belongs in "Verify first."
+
+**4. Safeguards.** I never enter participant information into personal tools, and I use the enterprise assistant under department policy. I check every number and citation before sharing. Agents get read-only tasks only; they do not send emails or change files. Against sycophancy, I ask "What is wrong with this plan?" and sometimes present my idea as a colleague's, because in the Module 5 probe the assistant agreed with my flawed plan until I reframed it.
+
+**5. Skill protection.** Once a month I run one outcome analysis in R entirely by myself before comparing it with an AI-assisted version. I also write the first paragraph of every report myself.
+
+**6. Wider responsibility.** I will try to be responsible when sharing AI-generated content, and I will tell my team when I have used AI.
+
+**7. Review plan.** I will review this charter next year.
+
+**8. AI-use disclosure.** I used my assistant to check grammar and to suggest the table layout. The tasks, choices, evidence and wording are my own.
+
+**Instructor key (released after learners submit their calibration scores)**
+
+| Criterion | Score | Why |
+| --- | --- | --- |
+| 1. Delegation map | 4 | Six specific tasks across all four zones, each with a reason tied to risk or skill |
+| 2. Use of evidence | 3 | Four sources from three modules and three Eval Set runs; Budzyń et al. is named rather than used to justify a choice |
+| 3. Quality of reasoning | 3 | All five SEATS steps applied to a real decision, but the cost of verification (it may take longer than reading the abstract) is not weighed |
+| 4. Safeguards and skill protection | 3 | Concrete practices and a skill plan; the agent safeguard is thin and gives no example |
+| 5. Wider responsibility and review | 2 | "Try to be responsible" is vague and not linked to Module 4; the review date has no triggers, such as a tool change or a new policy |
+| 6. Clarity and honesty | 3 | Clear and personal; the disclosure is present but brief |
+| **Total** | **18/24** | **Passes (17 or more)** |
 
 ## Field Journal and knowledge check
 
-Module 5 closes the Field Journal with two entries and uses a shorter, 10-item knowledge check, because the capstone carries most of the assessment.
+Module 5 closes the Field Journal with two entries and uses a shorter, 10-item knowledge check, because the capstone carries most of the assessment. At least two items per attempt ask learners to apply a SEATS step.
 
 **Entry 9 — My relationship with AI (after the introduction video)**
 
@@ -255,11 +313,12 @@ Module 5 closes the Field Journal with two entries and uses a shorter, 10-item k
 | Objective | Items per attempt | Pool size | Item type |
 | --- | --- | --- | --- |
 | 1 · Privacy and data | 2 | 4 | Scenario-based multiple choice |
-| 2 · Sycophancy and anthropomorphism | 3 | 6 | Scenario-based multiple choice |
+| 2 · Sycophancy and anthropomorphism | 2 | 6 | Scenario-based multiple choice |
 | 3 · Companions and wellbeing evidence | 2 | 4 | Multiple choice |
-| 4 · Learning with AI | 3 | 6 | Scenario-based multiple choice |
+| 4 · Learning with AI | 2 | 6 | Scenario-based multiple choice |
+| 7 · Reading the future | 2 | 4 | Scenario-based multiple choice (applying SEATS to a forecast) |
 
-**Draft items (four of 20; correct answer in bold)**
+**Draft items (four of 24; correct answer in bold)**
 
 1. *(Obj. 1)* Which practice best protects sensitive work information when using a personal AI account?
    - A. Deleting the chat after the answer
@@ -290,10 +349,10 @@ Module 5 adds the peer-review workflow and the course-completion logic for the c
 | --- | --- | --- |
 | Introduction video and Chapters 5.1–5.5 | Content | Instructor-recorded video with slides and captions; Chapter 5.3 page includes the care note and support resources |
 | Sycophancy Probe and privacy audit | Assignments (file submission) | Templates as .docx and online form; completion rubric |
-| Capstone charter | Assignments, with the peer-review rubric attached | Template as .docx and online form; one revision allowed within the window |
-| Peer review | D2L peer-assessment tool if licensed by Arizona Online; otherwise an integrated peer-review tool or a structured Discussions workflow | Two anonymous assignments per learner; calibration sample first; moderation triggers as listed above |
+| Capstone charter | Assignments, with the peer-review rubric attached | Template as .docx and online form; one revision allowed within the window; learners can download their final charter and feedback |
+| Peer review | D2L peer-assessment tool if available on Arizona Online's D2L; otherwise the backup workflow above (Assignments with rubric, Groups and Discussions) | Two anonymous assignments per learner; calibration sample first; moderation triggers as listed above |
 | Field Journal Entries 9–10 | Assignments (private folder) | Course-wide journal folder |
-| Knowledge check | Quizzes, with a question pool | 10 of 20 items; 80% pass; unlimited attempts |
+| Knowledge check | Quizzes, with a question pool | 10 of 24 items; 80% pass; unlimited attempts |
 | Certificate | Awards, with Release Conditions | Issued automatically when all conditions below are met |
 
 **Certificate completion conditions (course-wide)**
@@ -315,13 +374,6 @@ Module 5 adds the peer-review workflow and the course-completion logic for the c
 - [ ] Review peer-score agreement and moderation cases; refine rubric wording if reviewers disagree often
 - [ ] Verify every link; review the "practical cautions" section for accuracy; log changes in a learner-visible version note
 
-## Open questions and next steps
-
-
-- [ ] Does Arizona Online's D2L license include a native peer-assessment tool, or should an integrated tool or a Discussions-based workflow be used?
-- [ ] Is a pass mark of 17/24 on the capstone appropriate, alongside 80% on the knowledge checks?
-- [ ] Who will write the sample charter used for peer-review calibration?
-- [ ] Should learners keep their charter after the course (for example, as a downloadable document or an optional public portfolio piece)?
 
 
 ***
