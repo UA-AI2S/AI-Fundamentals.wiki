@@ -1,7 +1,8 @@
 # Module 2 — AI in Science and Discovery: Design 
 
-Oct 4, 2026 · @Carlos Lizarraga
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_in_Scientific_Discovery_Overview.png" width=1000>
 
+***
 ## Module at a glance
 
 Module 2 shows how AI is changing the way knowledge is produced across health, the social sciences, the humanities, business and the earth sciences, and how to tell sound AI-based findings from weak ones, in about 4 hours.
