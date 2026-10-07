@@ -3,6 +3,8 @@
 <p><img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_in_Scientific_Discovery_Overview.png" width=1000>
 
 ***
+
+
 ## Module at a glance
 
 Module 2 shows how AI is changing the way knowledge is produced across health, the social sciences, the humanities, business and the earth sciences, and how to tell sound AI-based findings from weak ones, in about 4 hours.
@@ -27,6 +29,8 @@ By the end of Module 2, learners will be able to:
 4. **Identify** common failure modes of AI-based research, including data leakage, overstated claims and illusions of understanding. *(Analyze)*
 5. **Evaluate** a public claim about an AI discovery by tracing it to its source and judging its evidence. *(Evaluate)*
 
+6) **Apply** the SEATS check to a public claim about AI-based science. *(Apply)*
+
 ## Module structure
 
 Module 2 follows the Module 1 pattern: one 3-minute introduction video, then five chapters built on curated readings and videos, for about 240 minutes in total.
@@ -35,13 +39,14 @@ Module 2 follows the Module 1 pattern: one 3-minute introduction video, then fiv
 | --- | --- | --- | --- | --- |
 | 0 | Module introduction video (instructor-recorded with slides, \~3 min) | All | Watch; write Field Journal Entry 3 | 15 |
 | 2.1 | Chapter: AI as a Research Instrument | 1 | Course page; one core reading | 25 |
-| 2.2 | Chapter: Health and Life Sciences | 2, 3 | Course page; one core reading | 35 |
-| 2.3 | Chapter: Society and the Humanities | 2, 3 | Course page; two short core readings | 30 |
+| 2.2 | Chapter: Health and Life Sciences | 2, 3 | Course page; one core reading; protein database | 30 |
+| 2.3 | Chapter: Society and the Humanities | 2, 3 | Course page; two short core readings; optional hands-on | 30 |
 | 2.4 | Chapter: Work and the Planet | 2, 3 | Course page; two short core readings | 30 |
-| 2.5 | Chapter: When AI-Based Science Fails | 4 | Course page; two short core readings; self-check | 30 |
-| A | Activity: Audit an AI Science Claim | 5 | Template; trace one claim to its source | 50 |
+| 2.5 | Chapter: When AI-Based Science Fails | 4 | Course page; two short core readings; self-check; practical cautions | 30 |
+| A | Activity: Audit an AI Science Claim | 5, 6 | Template; trace one claim to its source | 55 |
 | J | Field Journal Entry 4 | 3, 5 | Guided prompts | 10 |
-| Q | Knowledge check | 1–5 | Auto-graded quiz, 12 items | 15 |
+| Q | Knowledge check | 1–6 | Auto-graded quiz, 12 items | 15 |
+|  | **Total** |  |  | **240** |
 
 **Introduction video (script outline, \~3 minutes)**
 
@@ -198,7 +203,7 @@ Each entry is 150–250 words, submitted to the private Journal folder; completi
 
 ## Knowledge check
 
-The quiz draws 12 items from a pool of 24, mostly scenario-based; passing is 80%, with unlimited retakes and feedback on each item.
+The quiz draws 12 items from a pool of 24, mostly scenario-based, with at least two items per attempt asking learners to apply a SEATS step (Objective 6, drawn from the scenario rows below); passing is 80%, with unlimited retakes and feedback on each item.
 
 | Objective | Items per attempt | Pool size | Item type |
 | --- | --- | --- | --- |
@@ -252,7 +257,7 @@ Module 2 reuses the Module 1 D2L structure; only the differences are listed here
 | Audit an AI Science Claim | Assignments (file submission) | Audit template as .docx and online form; completion rubric attached |
 | Field Journal Entries 3–4 | Assignments (private folder) | Same course-wide journal folder as Module 1 |
 | Knowledge check | Quizzes, with a question pool | 12 of 24 items; 80% pass; unlimited attempts |
-| Sequencing | Release Conditions | Module 2 unlocks after Module 1 completion; Module 3 unlocks after the quiz is passed and the activity submitted |
+| Sequencing | Release Conditions | Module 2 unlocks after Module 1 completion; Module 3 unlocks after the quiz is passed and the activity and Journal Entries 3–4 are submitted |
 
 **Six-month review checklist**
 
@@ -264,11 +269,6 @@ Module 2 reuses the Module 1 D2L structure; only the differences are listed here
 - [ ] Review quiz item statistics and revise outliers
 - [ ] Review the "practical cautions" section for accuracy; log changes in a learner-visible version note
 
-## Open questions for the Module 2 build
-
-- [ ] Should the ten starter claims for the activity be curated by the instructor, or should learners always find their own?
-- [ ] Some core sources are long (the Chapter 2.2 video runs about 25 minutes). Keep them as core, or move them to optional and rely on the shorter readings?
-- [ ] Should Module 2 add a use case from education or law, to widen the professional range further?
 
 
 ***
