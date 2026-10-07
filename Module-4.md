@@ -1,6 +1,8 @@
 # Module 4 — AI and Society
 
-Oct 4, 2026 · @Carlos Lizarraga
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_and_Society_Overview_Infographic.png" width=1000>
+
+***
 
 ## Module at a glance
 
