@@ -11,14 +11,6 @@ Module 4 widens the lens from the individual to society: who gains and who bears
 
 **Guiding question:** Who benefits, who bears the costs, and how do we know?
 
-| Element | Decision |
-| --- | --- |
-| Effort budget | About 4 hours of the 20-hour course |
-| Platform | D2L Brightspace, asynchronous, self-paced; unlocked after Module 3 |
-| Media mix | One instructor-recorded introduction video (\~3 min, with slides); curated readings and YouTube videos per chapter, linked from D2L; hands-on lab |
-| Graded work | Knowledge check (80% to pass, retakes allowed); Provenance and Footprint Lab submission; Personal Eval Set re-run; two Field Journal entries |
-| Tone | Balanced: each chapter presents documented benefits, documented harms and open questions, without advocacy |
-
 **Learning objectives**
 
 By the end of Module 4, learners will be able to:
