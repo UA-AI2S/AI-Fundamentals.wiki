@@ -4,14 +4,18 @@
 
 ***
 
+# AI Fundamentals for Professionals — Course Blueprint (Stage 1)
+
+Oct 4, 2026 · @Carlos Lizarraga
+
 ## Course overview
 
 This course teaches judgment about AI, not proficiency with any single tool: learners finish able to decide when, how much, and on what terms to rely on AI in their work and lives.
 
 | Element | Decision |
 | --- | --- |
-| Audience | Professionals and students across disciplines, basic science literacy assumed |
-| Delivery | Fully online, asynchronous, self-paced; open to anyone on the Internet |
+| Audience | Professionals and students across disciplines, inside and outside the University of Arizona; basic science literacy assumed |
+| Delivery | Fully online, asynchronous, self-paced on Arizona Online's open D2L platform (separate from UA's main D2L), which provides its own registration, staff and learner support; open to anyone interested in lifelong learning |
 | Credential | Certificate of completion (requirements below) |
 | Tools | Learners use their own AI tools, paid or free tier; no university tools provided |
 | Technical depth | Intermediate and conceptual; terms supported by a course glossary and optional readings |
@@ -51,12 +55,12 @@ By the end of the course, learners will be able to:
 
 **Certificate requirements (proposed)**
 
-- Complete all five modules, including each module's end-of-module knowledge check (passing score 80%).
-- Submit the required experiential activity per module (one structured reflection or artifact each).
-- Maintain the AI Field Journal and Personal Eval Set across modules.
-- Submit the capstone Personal AI Use Charter, assessed against a published rubric.
+- Pass each module's knowledge check (80%; unlimited attempts).
+- Submit each module's required activities (one in Modules 1 and 2; two in Modules 3 and 4; the probe and audit in Module 5) and both Field Journal entries. These, with the quiz, unlock the next module.
+- Run the Personal Eval Set in Modules 3, 4 and 5.
+- Score at least 17/24 on the peer-reviewed capstone charter, and complete two peer reviews.
 
-Estimated learner effort: 3–4 hours per module, plus the capstone. Confirmed: 20 hours in total for the certificate.
+Estimated learner effort: about 4 hours per module, with the capstone and peer review inside Module 5's budget. Confirmed: about 20 hours in total for the certificate.
 
 ## The five modules
 
@@ -103,7 +107,7 @@ The modules move from mechanism (how AI works) to practice (how to work with it)
 
 **Objectives:** Choose a collaboration pattern suited to a task. Specify and supervise a delegated multi-step task. Build and score a personal evaluation set.
 
-**Signature activity — Delegation Drill:** learners hand an agent or assistant a multi-step task from their work and log every point where human oversight was needed.
+**Activities — Delegation Drill and Personal Eval Set (version 1):** learners delegate a multi-step task and log every point where oversight was needed, then build and score six test items from their own work.
 
 ### Module 4 — AI and Society: Work, Information, Fairness and the Planet
 
@@ -117,7 +121,7 @@ The modules move from mechanism (how AI works) to practice (how to work with it)
 
 **Objectives:** Distinguish task exposure from job displacement. Analyze a documented bias case. Estimate the footprint of an AI workflow with stated uncertainty. Compare governance approaches.
 
-**Signature activity — Provenance and Footprint Lab:** learners verify the origin of three media items, then estimate the energy use of one of their own AI workflows with explicit low and high bounds.
+**Activities — Provenance and Footprint Lab, plus Personal Eval Set re-run:** learners verify the origin of three media items, estimate the energy use of one of their AI workflows with low and high bounds, and re-run their six test items.
 
 ### Module 5 — AI in Personal Life: Agency, Privacy and Wellbeing
 
@@ -131,9 +135,9 @@ The modules move from mechanism (how AI works) to practice (how to work with it)
 
 **Objectives:** Audit the privacy settings of tools in personal use. Detect and counter sycophantic responses. Articulate personal boundaries for AI use grounded in evidence.
 
-**Signature activity — Sycophancy Probe:** learners present a deliberately flawed argument with confidence, record the response, then test prompts that elicit honest critique.
+**Activities — Sycophancy Probe and privacy audit:** learners present a flawed argument as their own and as a colleague's, push back on criticism to see whether the AI gives way, and audit the privacy and memory settings of their tools; then a final Personal Eval Set run.
 
-**Capstone — Personal AI Use Charter:** completed at the end of Module 5 (see next section).
+**Capstone — Personal AI Use Charter:** drafted in Journal Entries 6 and 8, then completed after the Module 5 knowledge check and peer-reviewed as the last step of the course.
 
 ## Course-spanning threads and assessment
 
@@ -141,9 +145,9 @@ Three threads connect the modules so that the certificate reflects sustained pra
 
 | Thread | What learners do | Where it appears | Assessed by |
 | --- | --- | --- | --- |
-| AI Field Journal | Log real AI interactions from work and life, coded against module concepts | Every module, 2–3 entries each | Completion check plus one structured reflection per module |
-| Personal Eval Set | Build 10–15 test items from their own tasks; re-run them as tools and skills change | Built in Module 3; revisited in Modules 4 and 5 | Rubric on test design and interpretation |
-| Personal AI Use Charter (capstone) | State where they will delegate, collaborate, verify or abstain, citing course evidence | Drafted across Modules 3–5; submitted at the end | Published rubric; peer review |
+| AI Field Journal | Reflect on real AI use, guided by module prompts | Two entries per module (10 in total), required before the next module opens | Completion check |
+| Personal Eval Set | Build 6 test items from their own tasks; re-run them as tools change, optionally adding one item | Built in Module 3; re-run in Modules 4 and 5 | Completion check; used as evidence in the capstone |
+| Personal AI Use Charter (capstone) | Place tasks in four zones (Delegate, Collaborate, Verify first, Keep human), citing course evidence | Drafted in Journal Entries 6 and 8; completed in Module 5 | Published rubric (24 points; pass at 17); peer review |
 
 **Critical-thinking thread.** Alongside the three threads above, the SEATS check runs through the whole course: learners rate their own SEATS habits in Field Journal Entry 1, apply SEATS in each module's activity, and re-rate themselves in Entry 10. The capstone rubric adds a dedicated "Quality of reasoning" criterion, and every module's knowledge check includes items that test SEATS on short scenarios.
 
@@ -193,40 +197,53 @@ Twenty core terms anchor the first draft; the full glossary grows module by modu
 
 ## Key readings by module
 
-Each module starts with two to four anchor sources. These are cited from prior knowledge; links, details and currency will be verified in Stage 2.
+These anchor sources were verified in Stage 2; each module document holds its full, linked source list, with core and optional items.
 
-**Evidence tiers:** PR = peer-reviewed · WP = working paper or preprint · IR = institutional or agency report · LAW = legislation
+**Evidence tiers:** PR = peer-reviewed · WP = working paper or preprint · IR = institutional or agency report · LAW = legislation · PRESS = press, blog or expert explainer
 
-| Module | Source | Tier | Use in course |
+| Module | Core source | Tier | Use in course |
 | --- | --- | --- | --- |
-| 1 | Dell'Acqua et al. (2023), *Navigating the Jagged Technological Frontier*, Harvard Business School Working Paper 24-013 | WP | Uneven capability; performance gains and losses with AI |
-| 1 | Kalai et al. (2025), *Why Language Models Hallucinate* (OpenAI) | WP | Hallucination as a structural property of training and evaluation |
-| 2 | Jumper et al. (2021), protein structure prediction with AlphaFold, *Nature* | PR | Health and life-science use case |
-| 2 | Argyle et al. (2023), "Out of One, Many": language models as simulated survey samples, *Political Analysis* | PR | Social-science use case and its limits |
-| 2 | Lam et al. (2023), GraphCast machine-learning weather forecasting, *Science* | PR | Earth-science use case |
-| 2 | Kapoor & Narayanan (2023), leakage and the reproducibility crisis in ML-based science, *Patterns* | PR | Failure modes of AI-based research |
-| 3 | Brynjolfsson, Li & Raymond (2025), *Generative AI at Work*, *Quarterly Journal of Economics* | PR | Field evidence on productivity, largest gains for novices |
-| 3 | Budzyń et al. (2025), endoscopist performance after routine AI exposure, *Lancet Gastroenterology & Hepatology* | PR | Deskilling evidence |
-| 3 | Noy & Zhang (2023), productivity effects of generative AI on writing tasks, *Science* | PR | Collaboration patterns in professional writing |
-| 4 | Eloundou et al. (2024), "GPTs are GPTs": labor-market exposure, *Science* | PR | Occupational exposure versus displacement |
-| 4 | Obermeyer et al. (2019), racial bias in a widely used health-care algorithm, *Science* | PR | Documented bias case |
-| 4 | International Energy Agency (2025), *Energy and AI* | IR | Electricity demand of data centers |
-| 4 | Regulation (EU) 2024/1689, the EU AI Act (incl. Article 4, AI literacy) | LAW | Governance landscape |
-| 5 | Sharma et al. (2024), *Towards Understanding Sycophancy in Language Models*, ICLR | PR | Mechanisms of sycophancy |
-| 5 | Fang et al. (2025), longitudinal randomized study of chatbot use and psychosocial outcomes (MIT Media Lab and OpenAI) | WP | Emotional reliance and wellbeing |
+| 1 | Kalai et al. (2025), *Why Language Models Hallucinate* | WP | Hallucination as a structural property (Ch. 1.3) |
+| 1 | Mollick (2023), *Centaurs and Cyborgs on the Jagged Frontier*, on Dell'Acqua et al. (2026), *Organization Science* | PRESS / PR | Uneven capability (Ch. 1.5) |
+| 1 | Stanford HAI (2026), *Inside the AI Index: 12 Takeaways* | IR | Current capabilities and limits (Ch. 1.4) |
+| 2 | Stanford HAI (2026), AI Index, Science chapter | IR | AI as a research instrument (Ch. 2.1) |
+| 2 | Nobel Prize in Chemistry 2024, popular information | IR | Protein structure prediction (Ch. 2.2) |
+| 2 | Bisbee et al. (2024), "Synthetic Replacements for Human Survey Data?", *Political Analysis* | PR | Limits of synthetic survey samples (Ch. 2.3) |
+| 2 | Price et al. (2025), GenCast, *Nature* | PR | Machine-learning weather forecasting (Ch. 2.4) |
+| 2 | Kapoor & Narayanan (2023), leakage and reproducibility, *Patterns* | PR | Failure modes of AI-based research (Ch. 2.5, optional) |
+| 3 | AI Fluency: Framework and Foundations, 4D Framework lesson | IR | Ways of working with AI (Ch. 3.1) |
+| 3 | Willison (2023), *Prompt injection: What's the worst that can happen?* | PRESS | Delegation risks for agents (Ch. 3.3) |
+| 3 | Husain (2024), *Your AI Product Needs Evals* | PRESS | Personal evaluation sets (Ch. 3.4) |
+| 3 | Budzyń et al. (2025), *Lancet Gastroenterology & Hepatology* | PR | Deskilling evidence (Ch. 3.5) |
+| 4 | ILO Working Paper 140 (2025) | WP | Exposure versus displacement (Ch. 4.1) |
+| 4 | Obermeyer et al. (2019), *Science* | PR | Documented bias case (Ch. 4.2) |
+| 4 | Reuters Institute (2026), *Digital News Report* | IR | AI and the information ecosystem (Ch. 4.3) |
+| 4 | Liang et al. (2023), GPT detectors and non-native writers, *Patterns* | PR | Education example (Ch. 4.3, optional) |
+| 4 | IEA (2025), *Energy and AI* | IR | Material footprint (Ch. 4.4) |
+| 4 | EU AI Act, Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 | LAW | Governance landscape (Ch. 4.5) |
+| 5 | Sharma et al. (2024), *Towards Understanding Sycophancy*, ICLR | PR | Mechanisms of sycophancy (Ch. 5.2) |
+| 5 | Fang et al. (2025), MIT Media Lab and OpenAI study | WP | Emotional reliance and wellbeing (Ch. 5.3) |
+| 5 | Kestin et al. (2025), AI tutoring, *Scientific Reports* | PR | Learning with AI (Ch. 5.4) |
+| 5 | International AI Safety Report (2026) | IR | Reading the future (Ch. 5.5) |
 
-## Stage 2 decisions
 
-| Question | Decision |
-| --- | --- |
-| Pilot module | Module 1 ([pilot design](https://claude.ai/code/artifact/e7cc1c29-4e15-4e08-b0ef-a6e91f848408)) |
-| Learning platform | D2L Brightspace |
-| Media mix | A combination: video, readings, interactive demos, hands-on practice |
-| Capstone grading | Peer review against a published rubric |
-| Total effort | 20 hours; 80% passing threshold on knowledge checks |
-| Review cycle | Every six months for all materials and activities |
+
+## Launch readiness
+
+
+| Item | Status | Owner |
+| --- | --- | --- |
+| Registration and learner support | Resolved: handled by Arizona Online's open D2L platform | Arizona Online |
+| Peer assessment | Native D2L tool if available; backup workflow defined in Module 5 | Arizona Online D2L team, instructor |
+| Peer-review staffing (fallback reviews, moderation, 10% spot-check) | Estimate hours per term from pilot enrollment | Arizona Online, instructor |
+| Module 4 lab test images | Six staff-created images specified in Module 4 | Course staff |
+| Calibration sample charter | Drafted in Module 5, with instructor key | Instructor to review |
+| Charter download | Decided: learners download their charter and feedback | — |
+| Time budgets (about 20 hours) | Run timed walkthroughs of the Module 1 activity and the Module 5 capstone during the pilot | Instructor |
+| Knowledge-check retakes | Proposed: unlimited attempts, with a 24-hour wait after the third attempt | Instructor decision |
+| Accessibility | Confirm WCAG 2.1 AA for course pages, slides and videos; agree how linked third-party content is handled | UA digital accessibility office |
 
 ***
 
 Created: 10/04/2026 (C. Lizárraga) <br>
-Updated: 10/04/2026 (C. Lizárraga)
+Updated: 10/06/2026 (C. Lizárraga)
