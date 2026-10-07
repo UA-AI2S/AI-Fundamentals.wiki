@@ -5,7 +5,6 @@
 ***
 
 
-
 ## Course overview
 
 This course teaches judgment about AI, not proficiency with any single tool: learners finish able to decide when, how much, and on what terms to rely on AI in their work and lives.
@@ -156,6 +155,14 @@ Three threads connect the modules so that the certificate reflects sustained pra
 - **Capstone:** peer-reviewed against a published rubric.
 - **Integrity:** learners are encouraged to use AI in activities; templates ask them to document how they did so.
 
+## Staged development roadmap
+
+Development proceeds in four stages, starting simple: this blueprint first, then one module at a time, with Module 1 as the pilot.
+
+&#91;embedded content: development roadmap · 4 stages, 3 gates\]
+
+Stage 2 repeats for each module after the pilot, so later modules benefit from what the first one teaches us.
+
 ## Starter glossary
 
 Twenty core terms anchor the first draft; the full glossary grows module by module in Stage 2.
@@ -201,8 +208,11 @@ These anchor sources were verified in Stage 2; each module document holds its fu
 | 2 | Bisbee et al. (2024), "Synthetic Replacements for Human Survey Data?", *Political Analysis* | PR | Limits of synthetic survey samples (Ch. 2.3) |
 | 2 | Price et al. (2025), GenCast, *Nature* | PR | Machine-learning weather forecasting (Ch. 2.4) |
 | 2 | Kapoor & Narayanan (2023), leakage and reproducibility, *Patterns* | PR | Failure modes of AI-based research (Ch. 2.5, optional) |
-| 3 | AI Fluency: Framework and Foundations, 4D Framework lesson | IR | Ways of working with AI (Ch. 3.1) |
+| 3 | Dakan & Feller, AI Fluency: Framework and Foundations, 4D Framework lesson | IR | Ways of working with AI (Ch. 3.1) |
+| 3 | MIT Sloan Teaching & Learning Technologies, *Effective Prompts for AI: The Essentials* | IR | Tool-neutral prompting and problem formulation (Ch. 3.2) |
+| 3 | White et al. (2023), *A Prompt Pattern Catalog*, Vanderbilt University | WP | Prompt patterns (Ch. 3.2, optional) |
 | 3 | Willison (2023), *Prompt injection: What's the worst that can happen?* | PRESS | Delegation risks for agents (Ch. 3.3) |
+| 3 | OWASP GenAI Security Project (2025), LLM06 Excessive Agency | IR | Non-profit security standard for agents (Ch. 3.3) |
 | 3 | Husain (2024), *Your AI Product Needs Evals* | PRESS | Personal evaluation sets (Ch. 3.4) |
 | 3 | Budzyń et al. (2025), *Lancet Gastroenterology & Hepatology* | PR | Deskilling evidence (Ch. 3.5) |
 | 4 | ILO Working Paper 140 (2025) | WP | Exposure versus displacement (Ch. 4.1) |
@@ -210,28 +220,14 @@ These anchor sources were verified in Stage 2; each module document holds its fu
 | 4 | Reuters Institute (2026), *Digital News Report* | IR | AI and the information ecosystem (Ch. 4.3) |
 | 4 | Liang et al. (2023), GPT detectors and non-native writers, *Patterns* | PR | Education example (Ch. 4.3, optional) |
 | 4 | IEA (2025), *Energy and AI* | IR | Material footprint (Ch. 4.4) |
-| 4 | EU AI Act, Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 | LAW | Governance landscape (Ch. 4.5) |
+| 4 | EU AI Act, Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 | LAW | EU risk-based law (Ch. 4.5) |
 | 5 | Sharma et al. (2024), *Towards Understanding Sycophancy*, ICLR | PR | Mechanisms of sycophancy (Ch. 5.2) |
 | 5 | Fang et al. (2025), MIT Media Lab and OpenAI study | WP | Emotional reliance and wellbeing (Ch. 5.3) |
 | 5 | Kestin et al. (2025), AI tutoring, *Scientific Reports* | PR | Learning with AI (Ch. 5.4) |
 | 5 | International AI Safety Report (2026) | IR | Reading the future (Ch. 5.5) |
 
+*Chapter 4.5 also uses Tech Policy Press (2026), "Where State AI Legislation Stands Half Way Into 2026" (PRESS), as the core reading on the U.S. federal–state approach. The six-country comparison is an optional appendix to Module 4.*
 
-
-## Launch readiness
-
-
-| Item | Status | Owner |
-| --- | --- | --- |
-| Registration and learner support | Resolved: handled by Arizona Online's open D2L platform | Arizona Online |
-| Peer assessment | Native D2L tool if available; backup workflow defined in Module 5 | Arizona Online D2L team, instructor |
-| Peer-review staffing (fallback reviews, moderation, 10% spot-check) | Estimate hours per term from pilot enrollment | Arizona Online, instructor |
-| Module 4 lab test images | Six staff-created images specified in Module 4 | Course staff |
-| Calibration sample charter | Drafted in Module 5, with instructor key | Instructor to review |
-| Charter download | Decided: learners download their charter and feedback | — |
-| Time budgets (about 20 hours) | Run timed walkthroughs of the Module 1 activity and the Module 5 capstone during the pilot | Instructor |
-| Knowledge-check retakes | Proposed: unlimited attempts, with a 24-hour wait after the third attempt | Instructor decision |
-| Accessibility | Confirm WCAG 2.1 AA for course pages, slides and videos; agree how linked third-party content is handled | UA digital accessibility office |
 
 ***
 
