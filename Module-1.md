@@ -1,4 +1,4 @@
-# Module 1 — How Modern AI Works: Pilot Design 
+# Module 1 — How Modern AI Works 
 
 <img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/How_Modern_AI_Works_Infographic.png" width=1000>
 
