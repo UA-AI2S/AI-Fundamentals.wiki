@@ -1,4 +1,4 @@
-# Module 4 — AI and Society: Design (Stage 2)
+# Module 4 — AI and Society
 
 Oct 4, 2026 · @Carlos Lizarraga
 
