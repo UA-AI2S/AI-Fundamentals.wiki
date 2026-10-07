@@ -11,13 +11,6 @@ Module 3 turns understanding into practice: learners decide how to divide work w
 
 **Guiding question:** How should I divide work between myself and AI?
 
-| Element | Decision |
-| --- | --- |
-| Effort budget | About 4 hours of the 20-hour course |
-| Platform | D2L Brightspace, asynchronous, self-paced; unlocked after Module 2 |
-| Media mix | One instructor-recorded introduction video (\~3 min, with slides); curated readings and YouTube videos per chapter, linked from D2L; hands-on practice with the learner's own AI tool |
-| Graded work | Knowledge check (80% to pass, retakes allowed); Delegation Drill submission; first version of the Personal Eval Set; two Field Journal entries |
-| Distinct from other courses | Prompting is covered briefly; the emphasis is on delegation, verification, evaluation and protecting expertise |
 
 **Learning objectives**
 
