@@ -1,4 +1,4 @@
-# Module 2 — AI in Science and Discovery: Design 
+# Module 2 — AI in Science and Discovery
 
 <p><img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_in_Scientific_Discovery_Overview.png" width=1000>
 
