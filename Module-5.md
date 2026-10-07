@@ -1,5 +1,7 @@
 # Module 5 — AI in Personal Life, and Capstone
 
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/Personal_AI_Use_Charter_Framework.png" width=1000>
+
 ***
 
 ## Module at a glance
