@@ -11,13 +11,6 @@ Module 2 shows how AI is changing the way knowledge is produced across health, t
 
 **Guiding question:** How is AI changing the way knowledge is produced, and how can we tell good AI-based science from bad?
 
-| Element | Decision |
-| --- | --- |
-| Effort budget | About 4 hours of the 20-hour course |
-| Platform | D2L Brightspace, asynchronous, self-paced; unlocked after Module 1 |
-| Media mix | One instructor-recorded introduction video (\~3 min, with slides); curated readings and YouTube videos per chapter, linked from D2L; hands-on practice |
-| Graded work | Knowledge check (80% to pass, retakes allowed); Audit an AI Science Claim submission; two Field Journal entries |
-| Audience assumption | Basic science literacy; no domain expertise in any field covered |
 
 **Learning objectives**
 
