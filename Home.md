@@ -158,17 +158,10 @@ Three threads connect the modules so that the certificate reflects sustained pra
 - **Capstone:** peer-reviewed against a published rubric.
 - **Integrity:** learners are encouraged to use AI in activities; templates ask them to document how they did so.
 
-## Staged development roadmap
-
-Development proceeds in four stages, starting simple: this blueprint first, then one module at a time, with Module 1 as the pilot.
-
-&#91;embedded content: development roadmap · 4 stages, 3 gates\]
-
-Stage 2 repeats for each module after the pilot, so later modules benefit from what the first one teaches us.
 
 ## Starter glossary
 
-Twenty core terms anchor the first draft; the full glossary grows module by module in Stage 2.
+Twenty core terms anchor the first draft; the full glossary grows module by module.
 
 | Term | Plain-language definition | Module |
 | --- | --- | --- |
@@ -197,7 +190,7 @@ Twenty core terms anchor the first draft; the full glossary grows module by modu
 
 ## Key readings by module
 
-These anchor sources were verified in Stage 2; each module document holds its full, linked source list, with core and optional items.
+Each module document holds its full, linked source list, with core and optional items.
 
 **Evidence tiers:** PR = peer-reviewed · WP = working paper or preprint · IR = institutional or agency report · LAW = legislation · PRESS = press, blog or expert explainer
 
