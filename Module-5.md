@@ -378,5 +378,5 @@ Module 5 adds the peer-review workflow and the course-completion logic for the c
 
 ***
 
-Created: 10/04/2026 (C. Lizárraga)
+Created: 10/04/2026 (C. Lizárraga) <br>
 Updated: 10/06/2026 (C. Lizárraga)
