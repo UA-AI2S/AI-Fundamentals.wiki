@@ -4,6 +4,9 @@
 
 ***
 
+[**Executive Summary**](https://github.com/UA-AI2S/AI-Fundamentals/blob/main/docs/AI_Fundamentals_Executive_Summary.pdf)
+
+***
 
 ## Course overview
 
@@ -232,4 +235,4 @@ These anchor sources were verified in Stage 2; each module document holds its fu
 ***
 
 Created: 10/04/2026 (C. Lizárraga) <br>
-Updated: 10/06/2026 (C. Lizárraga)
+Updated: 10/08/2026 (C. Lizárraga)
