@@ -4,7 +4,7 @@
 
 ***
 
-[**Executive Summary**](https://github.com/UA-AI2S/AI-Fundamentals/blob/main/docs/AI_Fundamentals_Executive_Summary.pdf)
+<p> :bookmark: [Executive Summary](https://github.com/UA-AI2S/AI-Fundamentals/blob/main/docs/AI_Fundamentals_Executive_Summary.pdf)
 
 ***
 
