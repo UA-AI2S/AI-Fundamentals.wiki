@@ -1,6 +1,6 @@
 [Home](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Home.b)
 
-- **Module 1**
+**Module 1**
 
 [1.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/1.1-Overview)
 
@@ -9,7 +9,7 @@
 [1.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/1.3-Apply-and-Reflect)
 
 
-- **Module 2**
+**Module 2**
 
 [2.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/2.1-Overview)
 
@@ -17,7 +17,7 @@
 
 [2.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/2.3-Apply-and-Reflect)
 
-- **Module 3**
+**Module 3**
 
 [3.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/3.1-Overview)
 
@@ -25,7 +25,7 @@
 
 [3.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/3.3-Apply-and-Reflect)
 
-- **Module 4**
+**Module 4**
 
 [4.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/4.1-Overview)
 
@@ -33,10 +33,10 @@
 
 [4.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/4.3-Apply-and-Reflect)
 
-- **Module 5**
+**Module 5**
 
-[5.1 Overview]()
+[5.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/5.1-Overview)
 
-[5.2 Foundational Concepts]()
+[5.2 Foundational Concepts](https://github.com/UA-AI2S/AI-Fundamentals/wiki/5.2-Foundational-Concepts)
 
-[5.3 Apply and Reflect]()
+[5.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/5.3-Apply-and-Reflect)
