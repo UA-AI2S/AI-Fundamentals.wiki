@@ -1,4 +1,4 @@
-[Home](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Home.b)
+[Home](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Home)
 
 **Module 1**
 
