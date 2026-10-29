@@ -1,6 +1,13 @@
 [Home](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Home.b)
 
-[Module 1](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Module-1.b)
+- **Module 1**
+
+[1.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/1.1-Overview)
+
+[1.2 Foundational Concepts](https://github.com/UA-AI2S/AI-Fundamentals/wiki/1.2-Foundational-Concepts)
+
+[1.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/1.3-Apply-and-Reflect)
+
 
 [Module 2](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Module-2.b)
 
