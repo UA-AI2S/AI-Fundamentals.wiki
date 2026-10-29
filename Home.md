@@ -1,4 +1,4 @@
-# AI Fundamentals: Using AI with Judgment
+# AI Fundamentals for Professionals
 
 
 <img src="https://github.com/UA-AI2S/AI-Fundamentals/blob/main/images/AI_Fundamentals_for_Professionals.png" width=1000>
