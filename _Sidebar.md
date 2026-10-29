@@ -9,9 +9,15 @@
 [1.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/1.3-Apply-and-Reflect)
 
 
-[Module 2](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Module-2.b)
+- **Module 2**
 
-[Module 3](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Module-3.b)
+[2.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/2.1-Overview)
+
+[2.2 Foundational Concepts](https://github.com/UA-AI2S/AI-Fundamentals/wiki/2.2-Foundational-Concepts)
+
+[2.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/2.3-Apply-and-Reflect)
+
+- **Module 3**
 
 [Module 4](https://github.com/UA-AI2S/AI-Fundamentals/wiki/module-4.b)
 
