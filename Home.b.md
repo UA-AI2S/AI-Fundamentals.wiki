@@ -119,6 +119,10 @@ To earn the certificate, you must:
 
 You can download your charter and peer feedback to keep after the course.
 
+<!--
+
+HIDDEN!
+
 ## 10. Course files
 
 | File | Contents |
@@ -130,7 +134,9 @@ You can download your charter and peer feedback to keep after the course.
 | `Module_4_AI_and_Society.md` | Work and jobs; bias and fairness; the information ecosystem; energy and materials; governing AI |
 | `Module_5_AI_in_Personal_Life_and_Capstone.md` | Privacy; sycophancy; AI companions and wellbeing; learning with AI; reading the future; capstone |
 
-## 11. Core glossary
+-->
+
+## 10. Core glossary
 
 | Term | Plain-language definition | Module |
 |---|---|---|
