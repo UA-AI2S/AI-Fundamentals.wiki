@@ -27,13 +27,16 @@
 
 - **Module 4**
 
-[4.1 Overview]()
+[4.1 Overview](https://github.com/UA-AI2S/AI-Fundamentals/wiki/4.1-Overview)
 
-[4.2 Foundational Concepts]()
+[4.2 Foundational Concepts](https://github.com/UA-AI2S/AI-Fundamentals/wiki/4.2-Foundational-Concepts)
 
-[4.3 Apply and Reflect]()
+[4.3 Apply and Reflect](https://github.com/UA-AI2S/AI-Fundamentals/wiki/4.3-Apply-and-Reflect)
 
- 
+- **Module 5**
 
-[Module 5](https://github.com/UA-AI2S/AI-Fundamentals/wiki/Module-5.b)
+[5.1 Overview]()
 
+[5.2 Foundational Concepts]()
+
+[5.3 Apply and Reflect]()
